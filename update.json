@@ -1,17 +1,17 @@
 {
   "launcher": {
-    "vc": 182,
-    "name": "5.4.93",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.93-universal.apk",
+    "vc": 183,
+    "name": "5.4.94",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.94-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.93-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.93-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.93-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.94-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.94-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.94-universal.apk"
     ],
-    "size": 1796059,
-    "sha256": "3c85b52d3e393eeddc546e5833b1392c6e31ab8d1d8b87c06e6e163410832d8e",
-    "note": "设置里加语音助手（小红）自己的升级入口；空调条条高 44dp、字 16sp 居中",
-    "apkName": "C5XLauncher-v5.4.93-universal.apk"
+    "size": 1800155,
+    "sha256": "9a1111c04507196dc55d2bec79a70c64c75a678232ef5b0c538e2b874c2b9b0c",
+    "note": "设置里加语音助手（小红）升级；检查/下载都出常驻进度浮层，点空白最小化到角标",
+    "apkName": "C5XLauncher-v5.4.94-universal.apk"
   },
   "xiaohong": {
     "vc": 17,
@@ -24,7 +24,7 @@
     ],
     "size": 15106827,
     "sha256": "c26c80b1f230af82fd5146dca155a692d184dbf1241b68d1d3ea11f8f62bceab",
-    "note": "可语音调风速/风向；浮窗改系统级",
+    "note": "可语音调风速/风向",
     "apkName": "C5X-XiaoHong-v1.6.9.apk"
   }
 }
