@@ -1,17 +1,17 @@
 {
   "launcher": {
-    "vc": 183,
-    "name": "5.4.94",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.94-universal.apk",
+    "vc": 184,
+    "name": "5.4.95",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.95-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.94-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.94-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.94-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.95-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.95-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.95-universal.apk"
     ],
     "size": 1800155,
-    "sha256": "9a1111c04507196dc55d2bec79a70c64c75a678232ef5b0c538e2b874c2b9b0c",
-    "note": "设置里加语音助手（小红）升级；检查/下载都出常驻进度浮层，点空白最小化到角标",
-    "apkName": "C5XLauncher-v5.4.94-universal.apk"
+    "sha256": "99af557341aaf2f34bb3824914e834d9e65e5a3d5ca3e077f265c3d11baf1e9d",
+    "note": "修：语音助手 15MB 包整包下载被掐断，改 1MB 分段续传 + 通道探测；失败时给手机直传的退路",
+    "apkName": "C5XLauncher-v5.4.95-universal.apk"
   },
   "xiaohong": {
     "vc": 17,
