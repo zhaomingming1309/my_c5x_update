@@ -1,17 +1,17 @@
 {
   "launcher": {
-    "vc": 184,
-    "name": "5.4.95",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.95-universal.apk",
+    "vc": 185,
+    "name": "5.4.96",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.96-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.95-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.95-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.95-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.96-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.96-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.96-universal.apk"
     ],
-    "size": 1800155,
-    "sha256": "99af557341aaf2f34bb3824914e834d9e65e5a3d5ca3e077f265c3d11baf1e9d",
-    "note": "修：语音助手 15MB 包整包下载被掐断，改 1MB 分段续传 + 通道探测；失败时给手机直传的退路",
-    "apkName": "C5XLauncher-v5.4.95-universal.apk"
+    "size": 1804251,
+    "sha256": "28bb89ca6ba0546aa8e4dd98503391f051b3892f4cab7c48237a8a2f6bf29627",
+    "note": "新增：下载完自动调安装器并回执「装上了/装不了」；缺「未知来源」权限时弹窗引导去开；从安装器返回即核对版本",
+    "apkName": "C5XLauncher-v5.4.96-universal.apk"
   },
   "xiaohong": {
     "vc": 17,
