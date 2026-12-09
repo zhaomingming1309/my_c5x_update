@@ -1,17 +1,17 @@
 {
   "launcher": {
-    "vc": 185,
-    "name": "5.4.96",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.96-universal.apk",
+    "vc": 186,
+    "name": "5.4.97",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.97-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.96-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.96-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.96-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.97-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.97-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.97-universal.apk"
     ],
     "size": 1804251,
-    "sha256": "428a9ddaeff76fe579917764964c1a7d8468149ef71612516aeb84c5ee54ef43",
-    "note": "新增：下载完自动调安装器并回执「装上了/装不了」；缺「未知来源」权限时弹窗引导去开；从安装器返回即核对版本；设置「诊断」新增安装器自检（未知来源开关 + 有没有安装器界面）",
-    "apkName": "C5XLauncher-v5.4.96-universal.apk"
+    "sha256": "eb269b7e2a3589cd620b4d4b9b45e92e3eb178515526b6b8609de629c38e849f",
+    "note": "修：车机连 GitHub 全被 reset（连 Range 都拿不到），改用国内中转 gh-proxy.com / ghproxy.net 优先；15MB 小红包整包 4 秒、sha256 一致",
+    "apkName": "C5XLauncher-v5.4.97-universal.apk"
   },
   "xiaohong": {
     "vc": 17,
