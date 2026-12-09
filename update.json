@@ -1,11 +1,16 @@
 {
   "launcher": {
-    "vc": 171,
-    "name": "5.4.82",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.82-universal.apk",
+    "vc": 175,
+    "name": "5.4.86",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.86-universal.apk",
+    "urls": [
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.86-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.86-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.86-universal.apk"
+    ],
     "size": 1787867,
-    "sha256": "0877206ea8585061e983ced44d252971e909b7eecc8263e7cf619a1f5d8010f3",
-    "note": "设置里加「检查更新」，桌面能自己从 GitHub 查新版并下载安装；手机直传也能传 APK 了。",
-    "apkName": "C5XLauncher-v5.4.82-universal.apk"
+    "sha256": "324b910dd89146ba332a2ac6c32b049e7fa167557fe8238c67661d3444032185",
+    "note": "检查更新挪进诊断页，结果只留『已是最新版』和『要更新吗』两句",
+    "apkName": "C5XLauncher-v5.4.86-universal.apk"
   }
 }
