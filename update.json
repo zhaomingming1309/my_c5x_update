@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.4.97-universal.apk"
   },
   "xiaohong": {
-    "vc": 17,
-    "name": "1.6.9",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.6.9.apk",
+    "vc": 18,
+    "name": "1.7.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.0.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.6.9.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.6.9.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.6.9.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.0.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.0.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.0.apk"
     ],
-    "size": 15106827,
-    "sha256": "c26c80b1f230af82fd5146dca155a692d184dbf1241b68d1d3ea11f8f62bceab",
-    "note": "可语音调风速/风向",
-    "apkName": "C5X-XiaoHong-v1.6.9.apk"
+    "size": 15110923,
+    "sha256": "795d6b34a6563c79f79e6bbf019309fc0f579ce931abe17a6628ff30ada8d6cd",
+    "note": "修：讯飞 ID 通道没回话时自动切系统识别；失败原因细分（包缺失/服务名不符/没网/麦被占/听不清）",
+    "apkName": "C5X-XiaoHong-v1.7.0.apk"
   }
 }
