@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 175,
-    "name": "5.4.86",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.86-universal.apk",
+    "vc": 177,
+    "name": "5.4.88",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.88-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.86-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.86-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.86-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.88-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.88-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.88-universal.apk"
     ],
-    "size": 1787867,
-    "sha256": "324b910dd89146ba332a2ac6c32b049e7fa167557fe8238c67661d3444032185",
-    "note": "检查更新挪进诊断页，结果只留『已是最新版』和『要更新吗』两句",
-    "apkName": "C5XLauncher-v5.4.86-universal.apk"
+    "size": 1791963,
+    "sha256": "92ba0493d3ecf8b4efbbc8b1a212d532897ac4de6f9ef1d8e1c7a92b566415c5",
+    "note": "清单请求加时间戳绕开 jsDelivr 12 小时缓存，并记住上次通的通道",
+    "apkName": "C5XLauncher-v5.4.88-universal.apk"
   }
 }
