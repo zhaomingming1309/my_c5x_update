@@ -9,8 +9,8 @@
       "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.96-universal.apk"
     ],
     "size": 1804251,
-    "sha256": "28bb89ca6ba0546aa8e4dd98503391f051b3892f4cab7c48237a8a2f6bf29627",
-    "note": "新增：下载完自动调安装器并回执「装上了/装不了」；缺「未知来源」权限时弹窗引导去开；从安装器返回即核对版本",
+    "sha256": "428a9ddaeff76fe579917764964c1a7d8468149ef71612516aeb84c5ee54ef43",
+    "note": "新增：下载完自动调安装器并回执「装上了/装不了」；缺「未知来源」权限时弹窗引导去开；从安装器返回即核对版本；设置「诊断」新增安装器自检（未知来源开关 + 有没有安装器界面）",
     "apkName": "C5XLauncher-v5.4.96-universal.apk"
   },
   "xiaohong": {
