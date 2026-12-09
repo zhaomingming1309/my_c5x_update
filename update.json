@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 177,
-    "name": "5.4.88",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.88-universal.apk",
+    "vc": 179,
+    "name": "5.4.90",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.90-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.88-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.88-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.88-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.90-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.90-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.90-universal.apk"
     ],
     "size": 1791963,
-    "sha256": "92ba0493d3ecf8b4efbbc8b1a212d532897ac4de6f9ef1d8e1c7a92b566415c5",
-    "note": "清单请求加时间戳绕开 jsDelivr 12 小时缓存，并记住上次通的通道",
-    "apkName": "C5XLauncher-v5.4.88-universal.apk"
+    "sha256": "e4a6660357ba32421670de59769b1f0a844651b1a3f1c5b90341b5b380dba6da",
+    "note": "顶栏风向亮暗修正；歌词进度自走表（暂停/原车桌面/通话后仍跟随）；小红提示音配套",
+    "apkName": "C5XLauncher-v5.4.90-universal.apk"
   }
 }
