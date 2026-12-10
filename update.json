@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 24,
-    "name": "1.7.6",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.6.apk",
+    "vc": 25,
+    "name": "1.7.7",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.7.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.6.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.6.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.6.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.7.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.7.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.7.apk"
     ],
     "size": 15115019,
-    "sha256": "054d6c2fb35ce033aa1c31240023f68ad98505d32c8646c043ea908a41e087b9",
-    "note": "彻底拆掉系统识别那一路（它只会盖住真原因）；开麦改成四个录音源轮流试，读到全零就换下一个；失败只说一句实话",
-    "apkName": "C5X-XiaoHong-v1.7.6.apk"
+    "sha256": "f7f06950312f380cedcfc66e68d1e52f702b72d74cb0e4e3b67a1be56d013eec",
+    "note": "浮窗挂前台服务，Android 9+ 后台录音不再读到全零；开麦四个源轮流试并把每个源的失败原因写在屏幕上",
+    "apkName": "C5X-XiaoHong-v1.7.7.apk"
   }
 }
