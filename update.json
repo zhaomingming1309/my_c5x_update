@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 29,
-    "name": "1.8.1",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.1.apk",
+    "vc": 30,
+    "name": "1.9.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.0.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.1.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.8.1.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.8.1.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.0.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.0.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.0.apk"
     ],
-    "size": 15115019,
-    "sha256": "b54543bf18de9d318b7be3ec229a0b11907a03cb4d61b97f6427a456637f729e",
-    "note": "修掉「识别完没互动」：回答出错不再静默，声音改成三级兜底（TA 语音包→系统TTS→车机讯飞）",
-    "apkName": "C5X-XiaoHong-v1.8.1.apk"
+    "size": 15119115,
+    "sha256": "18aa4571b75725daed94f438045192a642cd3b8915b396cfb366d015606a202f",
+    "note": "连续对话：答完自动接回收音，你不说才退出；句首唤醒词剥掉直接执行（「小红，打开内循环」一次说完）；来电靠音频焦点+电话状态挂起，挂断回待命",
+    "apkName": "C5X-XiaoHong-v1.9.0.apk"
   }
 }
