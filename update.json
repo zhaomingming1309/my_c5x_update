@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 23,
-    "name": "1.7.5",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.5.apk",
+    "vc": 24,
+    "name": "1.7.6",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.6.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.5.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.5.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.5.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.6.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.6.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.6.apk"
     ],
     "size": 15115019,
-    "sha256": "3580cd2e991d5a047080e847740d66c9ed4f92041c602e72664942df344472cb",
-    "note": "补上联网权限（之前漏了，云端听写必然失败）；彻底不再拉原车语音界面；没网/没权限/没声音分三句说清楚",
-    "apkName": "C5X-XiaoHong-v1.7.5.apk"
+    "sha256": "054d6c2fb35ce033aa1c31240023f68ad98505d32c8646c043ea908a41e087b9",
+    "note": "彻底拆掉系统识别那一路（它只会盖住真原因）；开麦改成四个录音源轮流试，读到全零就换下一个；失败只说一句实话",
+    "apkName": "C5X-XiaoHong-v1.7.6.apk"
   }
 }
