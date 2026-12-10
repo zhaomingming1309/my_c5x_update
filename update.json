@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.0-universal.apk"
   },
   "xiaohong": {
-    "vc": 19,
-    "name": "1.7.1",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.1.apk",
+    "vc": 20,
+    "name": "1.7.2",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.2.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.1.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.1.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.1.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.2.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.2.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.2.apk"
     ],
     "size": 15110923,
-    "sha256": "49e30eb10b19d199bfec7713257589bee90d1330dd826e7bf67707fa17b1c48e",
-    "note": "修：手机/Android 6 以上会申请录音权限；设备上没有车机讯飞时直接走系统识别",
-    "apkName": "C5X-XiaoHong-v1.7.1.apk"
+    "sha256": "b13b67f7e439d690cb0cb84113439ae3add4bef9afef5be120f116c80487ccfe",
+    "note": "修：第一路 7 秒没回话先叫醒讯飞界面再等 6 秒（它只在界面前台才收音）；报权限不足先自动重试一次，仍失败就当场测麦克风，分清是小红没麦还是识别服务拿不到麦",
+    "apkName": "C5X-XiaoHong-v1.7.2.apk"
   }
 }
