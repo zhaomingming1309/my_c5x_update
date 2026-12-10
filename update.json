@@ -14,17 +14,18 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 35,
-    "name": "1.9.5",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.5.apk",
+    "vc": 36,
+    "name": "1.9.6",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.6.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.5.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.5.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.5.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.6.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.6.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.6.apk"
     ],
-    "size": 15123211,
-    "sha256": "1f534976342289e202aa83f4d0858f89f6391877c90ec15846fa416306503e6b",
-    "note": "根治半句就停：播报改由系统播放器整段播完；待命时可喊「小红」唤醒；来电不再中途掐断播报",
-    "apkName": "C5X-XiaoHong-v1.9.5.apk"
+    "size": 16990987,
+    "sha256": "b80a7c20951206bc38ff947a586d93982e208f4a295ee048ee24f3b87748dfe3",
+    "note": "全部台词改用圣堂刺客原音色，系统语音彻底停用；补录26句新台词；播报整段播完；待命可喊小红唤醒",
+    "apkName": "C5X-XiaoHong-v1.9.6.apk"
   }
 }
+
