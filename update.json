@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 28,
-    "name": "1.8.0",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.0.apk",
+    "vc": 29,
+    "name": "1.8.1",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.1.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.0.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.8.0.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.8.0.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.1.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.8.1.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.8.1.apk"
     ],
     "size": 15115019,
-    "sha256": "aeb81fc475de07c6abaf4237a3f4359c0ec56c25273e7996200c8f91c8fbf811",
-    "note": "修掉「一直正在识别」：收工门被提前放开导致结果永远不回来；另加 7 秒看门狗和 socket 读超时，任何卡死都会开口说一句",
-    "apkName": "C5X-XiaoHong-v1.8.0.apk"
+    "sha256": "b54543bf18de9d318b7be3ec229a0b11907a03cb4d61b97f6427a456637f729e",
+    "note": "修掉「识别完没互动」：回答出错不再静默，声音改成三级兜底（TA 语音包→系统TTS→车机讯飞）",
+    "apkName": "C5X-XiaoHong-v1.8.1.apk"
   }
 }
