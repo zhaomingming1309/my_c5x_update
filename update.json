@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.0-universal.apk"
   },
   "xiaohong": {
-    "vc": 20,
-    "name": "1.7.2",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.2.apk",
+    "vc": 21,
+    "name": "1.7.3",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.3.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.2.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.2.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.2.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.3.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.3.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.3.apk"
     ],
-    "size": 15110923,
-    "sha256": "b13b67f7e439d690cb0cb84113439ae3add4bef9afef5be120f116c80487ccfe",
-    "note": "修：第一路 7 秒没回话先叫醒讯飞界面再等 6 秒（它只在界面前台才收音）；报权限不足先自动重试一次，仍失败就当场测麦克风，分清是小红没麦还是识别服务拿不到麦",
-    "apkName": "C5X-XiaoHong-v1.7.2.apk"
+    "size": 15115019,
+    "sha256": "2b31d7eb445711f6a9bc9b71e15920efda16bcb04b3ab242c52ccb74110b182a",
+    "note": "新增：讯飞 WebAPI 流式听写作首选，音频由小红自己采集送云端，不再受车机录音权限限制；失败才退回车机自带识别",
+    "apkName": "C5X-XiaoHong-v1.7.3.apk"
   }
 }
