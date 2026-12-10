@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 31,
-    "name": "1.9.1",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.1.apk",
+    "vc": 32,
+    "name": "1.9.2",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.2.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.1.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.1.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.1.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.2.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.2.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.2.apk"
     ],
     "size": 15119115,
-    "sha256": "02b4e51dea334179c13166a7d87a1989ac4271ce444992b3f1f42ac06092ddce",
-    "note": "修误报来电：不再把任何音频焦点被抢当成电话，只认通话模式；识别改用带回声消除的音源，播报时长按采样数精确算，接回收音留足尾巴；收音期间自动压低音乐",
-    "apkName": "C5X-XiaoHong-v1.9.1.apk"
+    "sha256": "490a6610edb1118517d220647e5c1c8da8b608b674d3756e3cd35dc5ce563b4e",
+    "note": "修「讲半句就停」：播报结束以引擎回调为准，不再按字数估；开麦前确认语音包与TTS都已停",
+    "apkName": "C5X-XiaoHong-v1.9.2.apk"
   }
 }
