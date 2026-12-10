@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 27,
-    "name": "1.7.9",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.9.apk",
+    "vc": 28,
+    "name": "1.8.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.0.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.9.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.9.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.9.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.8.0.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.8.0.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.8.0.apk"
     ],
     "size": 15115019,
-    "sha256": "b5a208e5cffa73a52c65ea9d9c40e579aa0904ddb6307997fed1d7f13c211c09",
-    "note": "说完静音 600ms 就收尾（原来 1.2 秒）；等结果 1.8 秒（原来 6 秒）；首段音频切成 40ms 帧发，讯飞才不会哑火；界面分「正在听」「正在识别」两段",
-    "apkName": "C5X-XiaoHong-v1.7.9.apk"
+    "sha256": "aeb81fc475de07c6abaf4237a3f4359c0ec56c25273e7996200c8f91c8fbf811",
+    "note": "修掉「一直正在识别」：收工门被提前放开导致结果永远不回来；另加 7 秒看门狗和 socket 读超时，任何卡死都会开口说一句",
+    "apkName": "C5X-XiaoHong-v1.8.0.apk"
   }
 }
