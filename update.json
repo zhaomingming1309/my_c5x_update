@@ -1,17 +1,17 @@
 {
   "launcher": {
     "vc": 197,
-    "name": "5.4.98",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.98-universal.apk",
+    "name": "5.4.99",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.99-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.98-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.98-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.98-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.99-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.99-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.99-universal.apk"
     ],
     "size": 1804251,
-    "sha256": "5af45f40327ee9d27217522abfd0557451301cc361599a8cc25f601eaf3b6208",
-    "note": "修：开了空调但没开 AC 时，顶栏「风向」两个字和云纹仍是灰的（原来拿压缩机当亮暗判据）",
-    "apkName": "C5XLauncher-v5.4.98-universal.apk"
+    "sha256": "4d75236f3ebafe4f2466ae60a83a326f3cb022bd4eb9a2b4053d6e4354f25288",
+    "note": "修：Android 8+ 补 REQUEST_INSTALL_PACKAGES（否则安装器被系统静默丢弃）；加 4 秒回看，没弹窗就引导去开「安装未知应用」；恢复默认设置挪进「诊断」",
+    "apkName": "C5XLauncher-v5.4.99-universal.apk"
   },
   "xiaohong": {
     "vc": 19,
