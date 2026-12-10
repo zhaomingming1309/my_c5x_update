@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 26,
-    "name": "1.7.8",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.8.apk",
+    "vc": 27,
+    "name": "1.7.9",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.9.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.8.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.8.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.8.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.9.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.9.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.9.apk"
     ],
     "size": 15115019,
-    "sha256": "3f269bc3ba9fabe2bcf09b2602b2e86963a66eeb5877bc8b6432fe64be4acbac",
-    "note": "Android 8+ 才把浮窗挂前台（9 起后台录音会读到全零）；4.4 车机不挂，不多出通知；开麦四个源轮流试并显示各自失败原因",
-    "apkName": "C5X-XiaoHong-v1.7.8.apk"
+    "sha256": "b5a208e5cffa73a52c65ea9d9c40e579aa0904ddb6307997fed1d7f13c211c09",
+    "note": "说完静音 600ms 就收尾（原来 1.2 秒）；等结果 1.8 秒（原来 6 秒）；首段音频切成 40ms 帧发，讯飞才不会哑火；界面分「正在听」「正在识别」两段",
+    "apkName": "C5X-XiaoHong-v1.7.9.apk"
   }
 }
