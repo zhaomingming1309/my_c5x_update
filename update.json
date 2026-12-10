@@ -1,17 +1,17 @@
 {
   "launcher": {
-    "vc": 197,
-    "name": "5.4.99",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.99-universal.apk",
+    "vc": 189,
+    "name": "5.5.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.0-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.99-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.99-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.99-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.0-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.0-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.0-universal.apk"
     ],
     "size": 1804251,
-    "sha256": "4d75236f3ebafe4f2466ae60a83a326f3cb022bd4eb9a2b4053d6e4354f25288",
-    "note": "修：Android 8+ 补 REQUEST_INSTALL_PACKAGES（否则安装器被系统静默丢弃）；加 4 秒回看，没弹窗就引导去开「安装未知应用」；恢复默认设置挪进「诊断」",
-    "apkName": "C5XLauncher-v5.4.99-universal.apk"
+    "sha256": "a126b5587ae2f0276c32baf4927b0be62d5d79717ae5e6891349dea840509458",
+    "note": "清新主题顶栏那行空调状态整条贴左（原来贴右），跟时钟左边缘对齐，各段热区位置跟着走",
+    "apkName": "C5XLauncher-v5.5.0-universal.apk"
   },
   "xiaohong": {
     "vc": 19,
