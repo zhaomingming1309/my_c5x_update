@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 25,
-    "name": "1.7.7",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.7.apk",
+    "vc": 26,
+    "name": "1.7.8",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.8.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.7.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.7.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.7.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.8.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.8.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.8.apk"
     ],
     "size": 15115019,
-    "sha256": "f7f06950312f380cedcfc66e68d1e52f702b72d74cb0e4e3b67a1be56d013eec",
-    "note": "浮窗挂前台服务，Android 9+ 后台录音不再读到全零；开麦四个源轮流试并把每个源的失败原因写在屏幕上",
-    "apkName": "C5X-XiaoHong-v1.7.7.apk"
+    "sha256": "3f269bc3ba9fabe2bcf09b2602b2e86963a66eeb5877bc8b6432fe64be4acbac",
+    "note": "Android 8+ 才把浮窗挂前台（9 起后台录音会读到全零）；4.4 车机不挂，不多出通知；开麦四个源轮流试并显示各自失败原因",
+    "apkName": "C5X-XiaoHong-v1.7.8.apk"
   }
 }
