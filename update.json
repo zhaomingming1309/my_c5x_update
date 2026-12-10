@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 33,
-    "name": "1.9.3",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.3.apk",
+    "vc": 34,
+    "name": "1.9.4",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.4.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.3.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.3.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.3.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.4.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.4.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.4.apk"
     ],
     "size": 15119115,
-    "sha256": "b7d20b692d76e801b4b87d378a5b07098b28c1e71412db25842cac1a899e983a",
-    "note": "撤掉收音时自动压低媒体音量：不再改系统音量档位，也不再可能把音量卡在低档",
-    "apkName": "C5X-XiaoHong-v1.9.3.apk"
+    "sha256": "025b90d41545512e6f4f51d855701c82e79d469b416e34568013b5f2cdbb50da",
+    "note": "连续对话里没人说话不再报错、安静待命；一次收音上限放宽到9秒；播报改用车机讯飞语音引擎出声；待命文案显示版本号",
+    "apkName": "C5X-XiaoHong-v1.9.4.apk"
   }
 }
