@@ -1,30 +1,30 @@
 {
   "launcher": {
-    "vc": 189,
-    "name": "5.5.0",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.0-universal.apk",
+    "vc": 190,
+    "name": "5.5.1",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.1-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.0-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.0-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.0-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.1-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.1-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.1-universal.apk"
     ],
-    "size": 1804251,
-    "sha256": "a126b5587ae2f0276c32baf4927b0be62d5d79717ae5e6891349dea840509458",
-    "note": "清新主题顶栏那行空调状态整条贴左（原来贴右），跟时钟左边缘对齐，各段热区位置跟着走",
-    "apkName": "C5XLauncher-v5.5.0-universal.apk"
+    "size": 1808347,
+    "sha256": "e3ec5c12c107bb0d40a57b2206fdfd91f79cf27f381a9556484a14f1caa54355",
+    "note": "语音指令补齐：打开任意应用、音量加减/静音、切蓝牙或U盘音源、换主题、调字号，全部走桌面现成通道",
+    "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 21,
-    "name": "1.7.3",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.3.apk",
+    "vc": 22,
+    "name": "1.7.4",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.4.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.3.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.3.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.3.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.7.4.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.7.4.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.7.4.apk"
     ],
-    "size": 15115019,
-    "sha256": "2b31d7eb445711f6a9bc9b71e15920efda16bcb04b3ab242c52ccb74110b182a",
-    "note": "新增：讯飞 WebAPI 流式听写作首选，音频由小红自己采集送云端，不再受车机录音权限限制；失败才退回车机自带识别",
-    "apkName": "C5X-XiaoHong-v1.7.3.apk"
+    "size": 15119115,
+    "sha256": "a9cecb4f024e6975057e350141796b2fdbb3affd3a2ea52ccdebe845011e5848",
+    "note": "已会说的新增：打开某应用、音量加减与静音、切蓝牙/U盘、换清新或卡尔主题、字号大小，配合桌面 5.5.1 生效",
+    "apkName": "C5X-XiaoHong-v1.7.4.apk"
   }
 }
