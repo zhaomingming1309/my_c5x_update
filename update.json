@@ -1,17 +1,17 @@
 {
   "launcher": {
-    "vc": 186,
-    "name": "5.4.97",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.97-universal.apk",
+    "vc": 187,
+    "name": "5.4.98",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.98-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.97-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.97-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.97-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.4.98-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.4.98-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.4.98-universal.apk"
     ],
     "size": 1804251,
-    "sha256": "eb269b7e2a3589cd620b4d4b9b45e92e3eb178515526b6b8609de629c38e849f",
-    "note": "修：车机连 GitHub 全被 reset（连 Range 都拿不到），改用国内中转 gh-proxy.com / ghproxy.net 优先；15MB 小红包整包 4 秒、sha256 一致",
-    "apkName": "C5XLauncher-v5.4.97-universal.apk"
+    "sha256": "5af45f40327ee9d27217522abfd0557451301cc361599a8cc25f601eaf3b6208",
+    "note": "修：开了空调但没开 AC 时，顶栏「风向」两个字和云纹仍是灰的（原来拿压缩机当亮暗判据）",
+    "apkName": "C5XLauncher-v5.4.98-universal.apk"
   },
   "xiaohong": {
     "vc": 18,
