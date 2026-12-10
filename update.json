@@ -14,17 +14,17 @@
     "apkName": "C5XLauncher-v5.5.1-universal.apk"
   },
   "xiaohong": {
-    "vc": 34,
-    "name": "1.9.4",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.4.apk",
+    "vc": 35,
+    "name": "1.9.5",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.5.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.4.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.4.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.4.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.5.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.5.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.5.apk"
     ],
-    "size": 15119115,
-    "sha256": "025b90d41545512e6f4f51d855701c82e79d469b416e34568013b5f2cdbb50da",
-    "note": "连续对话里没人说话不再报错、安静待命；一次收音上限放宽到9秒；播报改用车机讯飞语音引擎出声；待命文案显示版本号",
-    "apkName": "C5X-XiaoHong-v1.9.4.apk"
+    "size": 15123211,
+    "sha256": "1f534976342289e202aa83f4d0858f89f6391877c90ec15846fa416306503e6b",
+    "note": "根治半句就停：播报改由系统播放器整段播完；待命时可喊「小红」唤醒；来电不再中途掐断播报",
+    "apkName": "C5X-XiaoHong-v1.9.5.apk"
   }
 }
