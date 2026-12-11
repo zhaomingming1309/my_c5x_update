@@ -1,31 +1,16 @@
 {
   "launcher": {
-    "vc": 190,
-    "name": "5.5.1",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.1-universal.apk",
+    "vc": 191,
+    "name": "5.5.2",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.2-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.1-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.1-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.1-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.2-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.2-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.2-universal.apk"
     ],
     "size": 1808347,
-    "sha256": "e3ec5c12c107bb0d40a57b2206fdfd91f79cf27f381a9556484a14f1caa54355",
-    "note": "语音指令补齐：打开任意应用、音量加减/静音、切蓝牙或U盘音源、换主题、调字号，全部走桌面现成通道",
-    "apkName": "C5XLauncher-v5.5.1-universal.apk"
-  },
-  "xiaohong": {
-    "vc": 36,
-    "name": "1.9.6",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.6.apk",
-    "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5X-XiaoHong-v1.9.6.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5X-XiaoHong-v1.9.6.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5X-XiaoHong-v1.9.6.apk"
-    ],
-    "size": 16990987,
-    "sha256": "b80a7c20951206bc38ff947a586d93982e208f4a295ee048ee24f3b87748dfe3",
-    "note": "全部台词改用圣堂刺客原音色，系统语音彻底停用；补录26句新台词；播报整段播完；待命可喊小红唤醒",
-    "apkName": "C5X-XiaoHong-v1.9.6.apk"
+    "sha256": "3943b65ea52f67f4e3931497d51d05831485eff9788d3b35747b672514657037",
+    "note": "语音助手（小红）从桌面整体下掉：Dock 图标、设置里的开关和叫小红出来、语音助手更新入口全部移除",
+    "apkName": "C5XLauncher-v5.5.2-universal.apk"
   }
 }
-
