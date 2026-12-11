@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 191,
-    "name": "5.5.2",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.2-universal.apk",
+    "vc": 192,
+    "name": "5.5.3",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.3-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.2-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.2-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.2-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.3-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.3-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.3-universal.apk"
     ],
     "size": 1808347,
-    "sha256": "5f30c461c035437ae6fc0a885ab983442b8a8bd9414cef60670f85474544d69a",
-    "note": "语音助手（小红）从桌面整体下掉：Dock 图标、设置里的开关和叫小红出来、语音助手更新入口全部移除；修原车歌词错位：原车进度往回拖/重开原图之后不再按老基准数",
-    "apkName": "C5XLauncher-v5.5.2-universal.apk"
+    "sha256": "96a0b79aa6d90780c2060f1dd6137cbb5f5ca9d7509d40d160e5420f2d003be1",
+    "note": "原车媒体深度解析后的同步修复：通知里的真实进度接进桌面（不再只靠自走）；同一首歌艺术家写法抖动不再被当成换歌（歌词不再从头）；拒绝固件清零的0位置（暂停回来不再回到开头）",
+    "apkName": "C5XLauncher-v5.5.3-universal.apk"
   }
 }
