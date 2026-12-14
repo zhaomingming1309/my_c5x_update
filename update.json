@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 199,
-    "name": "5.6.0",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.0-universal.apk",
+    "vc": 200,
+    "name": "5.6.1",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.1-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.0-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.0-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.0-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.1-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.1-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.1-universal.apk"
     ],
     "size": 1820635,
-    "sha256": "44851d6eaf703af81cdd31dccec7c71a4c87c91ebd31e575743d2fe62b48294b",
-    "note": "「拉起原车语音」「停掉原车语音」点完会自动等 1.5 秒回读真实状态（唤醒/对话/识别中），一次点击就能判断是接口通还是只是没接到方控。麦克风短测不再被扫描误报「正忙」，会等最多 8 秒。麦克风判定档位改成 <40 静音 / 400~1500 环境声 / >1500 才有真人说话。",
-    "apkName": "C5XLauncher-v5.6.0-universal.apk"
+    "sha256": "75c05ced2221bb4a81a2b4002253479b5049a36704d4153c0969d7e96aef183f",
+    "note": "方控键抓取：回调收不到就改成主动查，每 300ms 轮询 isVrStarted()，按方向盘语音键原车语音一启动就记一次时刻并自动 hideVR 收掉原车界面。面板第一行「方控监听」直接看计数。",
+    "apkName": "C5XLauncher-v5.6.1-universal.apk"
   }
 }
