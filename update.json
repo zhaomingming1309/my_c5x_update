@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 198,
-    "name": "5.5.9",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.9-universal.apk",
+    "vc": 199,
+    "name": "5.6.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.0-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.9-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.9-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.9-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.0-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.0-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.0-universal.apk"
     ],
     "size": 1820635,
-    "sha256": "2edb6cffaedc24c4073d5bf99fbd5dfc8064ff24ba2673b7d41d3f033ee7c2b7",
-    "note": "修 5.5.8 把桌面搞黑屏的问题：3 秒连续录音在这台车机上会让 AudioRecord.read 永久阻塞（read 是 native 阻塞调用，拦不住），进程被拖死。改成只读 3 帧 0.3 秒、读完立刻 release，和探测里那种短读一致。另加麦克风互斥闸门，短测和整轮扫描不会同时抢麦。若扫描没跑起来会直接说明原因，不再永远停在「检测中」。",
-    "apkName": "C5XLauncher-v5.5.9-universal.apk"
+    "sha256": "44851d6eaf703af81cdd31dccec7c71a4c87c91ebd31e575743d2fe62b48294b",
+    "note": "「拉起原车语音」「停掉原车语音」点完会自动等 1.5 秒回读真实状态（唤醒/对话/识别中），一次点击就能判断是接口通还是只是没接到方控。麦克风短测不再被扫描误报「正忙」，会等最多 8 秒。麦克风判定档位改成 <40 静音 / 400~1500 环境声 / >1500 才有真人说话。",
+    "apkName": "C5XLauncher-v5.6.0-universal.apk"
   }
 }
