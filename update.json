@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 208,
-    "name": "5.7.4",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.4-universal.apk",
+    "vc": 209,
+    "name": "5.8.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.0-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.4-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.4-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.4-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.0-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.0-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.0-universal.apk"
     ],
-    "size": 2058278,
-    "sha256": "7374119b85d09b51f0760e6a09e9082ff7770a5b0118a9ab2aeca759c5721bda",
-    "note": "下载进度改成看得见：连接超时 20 秒缩到 6 秒，通道逐条播报「第几条/共几条」，总大小未知时走跑马灯而不是假 0%，每秒刷一次已下载量和卡住秒数。会记住上次真正下成功的那条地址，下次直接排第一。",
-    "apkName": "C5XLauncher-v5.7.4-universal.apk"
+    "size": 2070566,
+    "sha256": "d338301aea661ea6e2ee5f9610fb1541f0af4f715c81317afb7c9673cb4b4dbf",
+    "note": "语音助手能办事了：点歌、播放控制、音量、空调、壁纸、开应用、主题、字号、打电话、导航、回桌面，说一句直接执行不出网。规则命不中才交给小智正常聊。诊断页多了「语音指令自测」，输一句话就能看它翻成什么。",
+    "apkName": "C5XLauncher-v5.8.0-universal.apk"
   }
 }
