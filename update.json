@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 207,
-    "name": "5.7.3",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.3-universal.apk",
+    "vc": 208,
+    "name": "5.7.4",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.4-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.3-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.3-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.3-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.4-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.4-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.4-universal.apk"
     ],
     "size": 2058278,
-    "sha256": "eb96f75a5e6a24fd6e20ea5e2124c95f0dbe4ef556031b8d22e88fe56e1bf013",
-    "note": "说话时把媒体音量短暂压低，说完自动还原。语音改走通知流，音乐压小不会连带把语音压小。诊断页新增「降音」按钮，可在 35%／20%／50%／不压 之间切。和导航播报降音互斥，不会两个逻辑抢同一个音量。",
-    "apkName": "C5XLauncher-v5.7.3-universal.apk"
+    "sha256": "7374119b85d09b51f0760e6a09e9082ff7770a5b0118a9ab2aeca759c5721bda",
+    "note": "下载进度改成看得见：连接超时 20 秒缩到 6 秒，通道逐条播报「第几条/共几条」，总大小未知时走跑马灯而不是假 0%，每秒刷一次已下载量和卡住秒数。会记住上次真正下成功的那条地址，下次直接排第一。",
+    "apkName": "C5XLauncher-v5.7.4-universal.apk"
   }
 }
