@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 201,
-    "name": "5.6.2",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.2-universal.apk",
+    "vc": 202,
+    "name": "5.6.3",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.3-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.2-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.2-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.2-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.3-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.3-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.3-universal.apk"
     ],
     "size": 1824731,
-    "sha256": "0b486299325a377cb99955835295540870d4b34de0cdecf1495f015a57c7b4a1",
-    "note": "方控键已验证可用（实测触发 3 次）。新增「全链路测试」：停原车语音 → 自己开麦 0.3 秒 → 恢复唤醒 → 原车 TTS 说一句，五步逐条显示成败。再加「方控自动接管」开关，打开后按方向盘语音键就会自动跑这条链路。",
-    "apkName": "C5XLauncher-v5.6.2-universal.apk"
+    "sha256": "2fd30106f205757ddc610eba9406ae56f75b946d88c877937d61d1f7f845b443",
+    "note": "新增「认一次试试」：直接调系统 SpeechRecognizer，说一句话看能不能拿到文字。车上装了讯飞客户端，如果它注册了标准识别服务，语音助手就不用自己接 opus 编解码，音频全交给讯飞。全链路测试的录音时长由 0.3 秒改 3 秒（原车退出后开麦已实测正常）。",
+    "apkName": "C5XLauncher-v5.6.3-universal.apk"
   }
 }
