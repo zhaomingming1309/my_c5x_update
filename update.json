@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 204,
-    "name": "5.7.0",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.0-universal.apk",
+    "vc": 206,
+    "name": "5.7.2",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.2-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.0-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.0-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.0-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.2-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.2-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.2-universal.apk"
     ],
-    "size": 1832923,
-    "sha256": "1c3301d776cd02b506dc71feecbce30fb2e84d6d7e6d111903ce2664a95dbf9f",
-    "note": "语音助手第一版接进来了：按方向盘语音键直接唤醒，说话走 16k PCM 上行（不碰 opus），回话用原车 TTS 出声，音色还是原车那个。方控监听改成开机常驻，不再依赖打开诊断页。诊断页「方控自动接管」改名「方控唤醒小智」，默认开。",
-    "apkName": "C5XLauncher-v5.7.0-universal.apk"
+    "size": 2058278,
+    "sha256": "bfbfc4b3a09bf0eb92e373277ba089bc2e27d9b2cf4737c3acfd0fb192fe49b1",
+    "note": "自带 opus 解码（libopus 1.3.1 固定点，lib/armeabi-v7a/libopusjni.so）。播报可以切小智音色，解码不了自动退回原车 TTS。诊断页「音色」按钮切换，报告里新增【播报】行显示 opus 是否可用和车机 ABI。",
+    "apkName": "C5XLauncher-v5.7.2-universal.apk"
   }
 }
