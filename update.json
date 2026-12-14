@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 210,
-    "name": "5.8.1",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.1-universal.apk",
+    "vc": 211,
+    "name": "5.8.2",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.2-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.1-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.1-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.1-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.2-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.2-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.2-universal.apk"
     ],
     "size": 2070566,
-    "sha256": "b93f9454850e6d7f320f358908802fa04335084ba296b7351c5ec94d0285086f",
-    "note": "语音助手的三个设置项（方向盘键给谁、播报音色、说话时降音）从诊断面板搬到设置页，各成一个可选菜单。诊断面板只留探测报告和指令自测。",
-    "apkName": "C5XLauncher-v5.8.1-universal.apk"
+    "sha256": "73c5823dc273f0ff76a7832bcf37d2cda2c65238075ee853ecb53f2a5cfd3f93",
+    "note": "修方向盘语音键黑屏：录音线程收不干净会一直攥着麦克风不放，同时又把原车唤醒放回去，两边抢一个麦把音频服务按死。现在停止时先强行解阻塞再退线程，最后才归还唤醒；上一轮没退完时拒绝再开第二轮。断开时浮窗直接显示原因，诊断报告里也加了小智日志。",
+    "apkName": "C5XLauncher-v5.8.2-universal.apk"
   }
 }
