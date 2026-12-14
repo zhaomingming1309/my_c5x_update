@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 206,
-    "name": "5.7.2",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.2-universal.apk",
+    "vc": 207,
+    "name": "5.7.3",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.3-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.2-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.2-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.2-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.3-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.3-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.3-universal.apk"
     ],
     "size": 2058278,
-    "sha256": "bfbfc4b3a09bf0eb92e373277ba089bc2e27d9b2cf4737c3acfd0fb192fe49b1",
-    "note": "自带 opus 解码（libopus 1.3.1 固定点，lib/armeabi-v7a/libopusjni.so）。播报可以切小智音色，解码不了自动退回原车 TTS。诊断页「音色」按钮切换，报告里新增【播报】行显示 opus 是否可用和车机 ABI。",
-    "apkName": "C5XLauncher-v5.7.2-universal.apk"
+    "sha256": "eb96f75a5e6a24fd6e20ea5e2124c95f0dbe4ef556031b8d22e88fe56e1bf013",
+    "note": "说话时把媒体音量短暂压低，说完自动还原。语音改走通知流，音乐压小不会连带把语音压小。诊断页新增「降音」按钮，可在 35%／20%／50%／不压 之间切。和导航播报降音互斥，不会两个逻辑抢同一个音量。",
+    "apkName": "C5XLauncher-v5.7.3-universal.apk"
   }
 }
