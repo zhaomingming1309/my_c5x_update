@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 194,
-    "name": "5.5.5",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.5-universal.apk",
+    "vc": 195,
+    "name": "5.5.6",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.6-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.5-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.5-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.5-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.6-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.6-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.6-universal.apk"
     ],
     "size": 1816539,
-    "sha256": "dfd3854d0a2ebbb27c11e19af16cadecac502f7ba814de1c93bcf40a07dbd2b0",
-    "note": "诊断页新增「语音探测」：一次测完方向盘语音键能不能到桌面、autosdk 语音接口对第三方开不开、麦克风各音源抢不抢得到（结果可发到手机）。另含上一版未发布的点歌：按歌名让桌面自己播 U 盘歌曲，不拉起原车界面。",
-    "apkName": "C5XLauncher-v5.5.5-universal.apk"
+    "sha256": "9265e9304bf3a0393addfadd4e3df03785cb850fc65258c025f47865d3916c81",
+    "note": "修「点更新老说已是最新版」：中转节点会缓存旧清单，以前第一条命中就收工，现在所有通道都过一遍取版本最高的那份；「已是最新」也会把本机 vc / 清单 vc / 来源通道摊开写清楚。含语音探测（诊断页）与点歌。",
+    "apkName": "C5XLauncher-v5.5.6-universal.apk"
   }
 }
