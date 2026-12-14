@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 195,
-    "name": "5.5.6",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.6-universal.apk",
+    "vc": 196,
+    "name": "5.5.7",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.7-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.6-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.6-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.6-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.7-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.7-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.7-universal.apk"
     ],
-    "size": 1816539,
-    "sha256": "9265e9304bf3a0393addfadd4e3df03785cb850fc65258c025f47865d3916c81",
-    "note": "修「点更新老说已是最新版」：中转节点会缓存旧清单，以前第一条命中就收工，现在所有通道都过一遍取版本最高的那份；「已是最新」也会把本机 vc / 清单 vc / 来源通道摊开写清楚。含语音探测（诊断页）与点歌。",
-    "apkName": "C5XLauncher-v5.5.6-universal.apk"
+    "size": 1820635,
+    "sha256": "8df95b7edc9d8e8a02b7723d81d2d33bd19c5de58575768acd8d342b0f4c3716",
+    "note": "语音探测升级：补上录音权限（上次麦克风 5 个音源全打不开，就是桌面没申请 RECORD_AUDIO，不是被原车占）；新增直接接入原车语音服务 VoiceProxy，挂上 IVRListener，按方向盘键就能看到原车语音回调；另加「试原车TTS」按钮，可先听原车音色。麦克风全失败时会自动请原车停一下唤醒再重测一次，测完自动恢复。",
+    "apkName": "C5XLauncher-v5.5.7-universal.apk"
   }
 }
