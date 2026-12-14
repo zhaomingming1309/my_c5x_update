@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 192,
-    "name": "5.5.3",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.3-universal.apk",
+    "vc": 194,
+    "name": "5.5.5",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.5-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.3-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.3-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.3-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.5.5-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.5.5-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.5.5-universal.apk"
     ],
-    "size": 1808347,
-    "sha256": "96a0b79aa6d90780c2060f1dd6137cbb5f5ca9d7509d40d160e5420f2d003be1",
-    "note": "原车媒体深度解析后的同步修复：通知里的真实进度接进桌面（不再只靠自走）；同一首歌艺术家写法抖动不再被当成换歌（歌词不再从头）；拒绝固件清零的0位置（暂停回来不再回到开头）",
-    "apkName": "C5XLauncher-v5.5.3-universal.apk"
+    "size": 1816539,
+    "sha256": "dfd3854d0a2ebbb27c11e19af16cadecac502f7ba814de1c93bcf40a07dbd2b0",
+    "note": "诊断页新增「语音探测」：一次测完方向盘语音键能不能到桌面、autosdk 语音接口对第三方开不开、麦克风各音源抢不抢得到（结果可发到手机）。另含上一版未发布的点歌：按歌名让桌面自己播 U 盘歌曲，不拉起原车界面。",
+    "apkName": "C5XLauncher-v5.5.5-universal.apk"
   }
 }
