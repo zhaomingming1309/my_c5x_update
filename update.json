@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 200,
-    "name": "5.6.1",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.1-universal.apk",
+    "vc": 201,
+    "name": "5.6.2",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.2-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.1-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.1-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.1-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.2-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.2-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.2-universal.apk"
     ],
-    "size": 1820635,
-    "sha256": "75c05ced2221bb4a81a2b4002253479b5049a36704d4153c0969d7e96aef183f",
-    "note": "方控键抓取：回调收不到就改成主动查，每 300ms 轮询 isVrStarted()，按方向盘语音键原车语音一启动就记一次时刻并自动 hideVR 收掉原车界面。面板第一行「方控监听」直接看计数。",
-    "apkName": "C5XLauncher-v5.6.1-universal.apk"
+    "size": 1824731,
+    "sha256": "0b486299325a377cb99955835295540870d4b34de0cdecf1495f015a57c7b4a1",
+    "note": "方控键已验证可用（实测触发 3 次）。新增「全链路测试」：停原车语音 → 自己开麦 0.3 秒 → 恢复唤醒 → 原车 TTS 说一句，五步逐条显示成败。再加「方控自动接管」开关，打开后按方向盘语音键就会自动跑这条链路。",
+    "apkName": "C5XLauncher-v5.6.2-universal.apk"
   }
 }
