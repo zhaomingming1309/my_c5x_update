@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 202,
-    "name": "5.6.3",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.3-universal.apk",
+    "vc": 203,
+    "name": "5.6.4",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.4-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.3-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.3-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.3-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.4-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.4-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.4-universal.apk"
     ],
     "size": 1824731,
-    "sha256": "2fd30106f205757ddc610eba9406ae56f75b946d88c877937d61d1f7f845b443",
-    "note": "新增「认一次试试」：直接调系统 SpeechRecognizer，说一句话看能不能拿到文字。车上装了讯飞客户端，如果它注册了标准识别服务，语音助手就不用自己接 opus 编解码，音频全交给讯飞。全链路测试的录音时长由 0.3 秒改 3 秒（原车退出后开麦已实测正常）。",
-    "apkName": "C5XLauncher-v5.6.3-universal.apk"
+    "sha256": "4182ab9c8426e6e9b342c0f0d7a60699710687495cec9debcefbae16a7969898",
+    "note": "报告里新增【编解码】段，直接列出这台车机有没有 Opus 编码/解码器，以及能编能解哪些音频格式——这决定识别走小智（opus）还是走纯 PCM 的听写。全链路测试的⑤后面加了 TTS 播放状态回读，能确认原车到底有没有真的出声。",
+    "apkName": "C5XLauncher-v5.6.4-universal.apk"
   }
 }
