@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 203,
-    "name": "5.6.4",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.4-universal.apk",
+    "vc": 204,
+    "name": "5.7.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.0-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.6.4-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.6.4-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.6.4-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.7.0-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.7.0-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.7.0-universal.apk"
     ],
-    "size": 1824731,
-    "sha256": "4182ab9c8426e6e9b342c0f0d7a60699710687495cec9debcefbae16a7969898",
-    "note": "报告里新增【编解码】段，直接列出这台车机有没有 Opus 编码/解码器，以及能编能解哪些音频格式——这决定识别走小智（opus）还是走纯 PCM 的听写。全链路测试的⑤后面加了 TTS 播放状态回读，能确认原车到底有没有真的出声。",
-    "apkName": "C5XLauncher-v5.6.4-universal.apk"
+    "size": 1832923,
+    "sha256": "1c3301d776cd02b506dc71feecbce30fb2e84d6d7e6d111903ce2664a95dbf9f",
+    "note": "语音助手第一版接进来了：按方向盘语音键直接唤醒，说话走 16k PCM 上行（不碰 opus），回话用原车 TTS 出声，音色还是原车那个。方控监听改成开机常驻，不再依赖打开诊断页。诊断页「方控自动接管」改名「方控唤醒小智」，默认开。",
+    "apkName": "C5XLauncher-v5.7.0-universal.apk"
   }
 }
