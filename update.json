@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 218,
-    "name": "5.9.1",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.1-universal.apk",
+    "vc": 219,
+    "name": "5.9.2",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.2-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.1-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.1-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.1-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.2-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.2-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.2-universal.apk"
     ],
-    "size": 2463912,
-    "sha256": "e4bcc5c423593bd4ab26884782056f65ff111edff41517688f77ff25d30c30b3",
-    "note": "文件管理新增「已安装软件」：只列第三方应用（系统应用和 com.hsae.* 那批全部过滤），单击看详情（包名/版本/大小/更新时间/安装位置，可打开或卸载），长按直接卸载。图片和视频行现在显示缩略图，视频取首帧。",
-    "apkName": "C5XLauncher-v5.9.1-universal.apk"
+    "size": 2468008,
+    "sha256": "780c1fc0e80d5f1c6683b2bec32b824eb35340361baa152ebee849fd5c246b0e",
+    "note": "文件管理：快捷条去掉「下载」「相机」，顺序改成 内部存储 / U盘 / 壁纸库 / 图片 / 影片 / 已安装软件；「图片」不再进文件夹，直接铺七列缩略图墙（内部存储+U盘全扫、最新的在前，点开可设壁纸或删除）；点哪一格快捷条哪一格就亮，列表项和缩略图按住也会亮。",
+    "apkName": "C5XLauncher-v5.9.2-universal.apk"
   }
 }
