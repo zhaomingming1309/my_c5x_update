@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 223,
-    "name": "5.9.6",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.6-universal.apk",
+    "vc": 224,
+    "name": "5.9.7",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.7-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.6-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.6-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.6-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.7-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.7-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.7-universal.apk"
     ],
-    "size": 3205430,
-    "sha256": "577eb635eeccb94ca853fe94998931620aef627173149402f38b0519d7c5f0a0",
-    "note": "桌面形象重绘成两套完整立绘：真人写真版和二次元版，各自有常态和聆听态，抠成透明底、下缘渐隐，不再是圆头像。设置 → 外观 → 形象风格 一点就换，位置和缩放还是长按拖动、双指拉伸。",
-    "apkName": "C5XLauncher-v5.9.6-universal.apk"
+    "size": 2881777,
+    "sha256": "c93d5aacb8e68bd7e258d2f6200eb7a001a43aaac60b4dacaaaffa1ada53259d",
+    "note": "立绘三态：常态、聆听、无人理 40 秒打瞌睡（一碰就醒）；写实那套已撤。双指缩放改成锁定按下时尺寸的线性映射，不再越拉越快。",
+    "apkName": "C5XLauncher-v5.9.7-universal.apk"
   }
 }
