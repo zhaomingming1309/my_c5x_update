@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 222,
-    "name": "5.9.5",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.5-universal.apk",
+    "vc": 223,
+    "name": "5.9.6",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.6-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.5-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.5-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.5-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.6-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.6-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.6-universal.apk"
     ],
-    "size": 2791592,
-    "sha256": "04b84157108b20c900ac07acafd3acd9730bb32847ae74f28a1e899d5768c64a",
-    "note": "桌面形象换成上传的两张真人照片：常态是托腮正视那张，聆听态是手撑下巴那张，做成圆形人像、圆外完全透明、边缘 16px 柔和淡出，位置和缩放还是长按拖动、双指拉伸。",
-    "apkName": "C5XLauncher-v5.9.5-universal.apk"
+    "size": 3205430,
+    "sha256": "577eb635eeccb94ca853fe94998931620aef627173149402f38b0519d7c5f0a0",
+    "note": "桌面形象重绘成两套完整立绘：真人写真版和二次元版，各自有常态和聆听态，抠成透明底、下缘渐隐，不再是圆头像。设置 → 外观 → 形象风格 一点就换，位置和缩放还是长按拖动、双指拉伸。",
+    "apkName": "C5XLauncher-v5.9.6-universal.apk"
   }
 }
