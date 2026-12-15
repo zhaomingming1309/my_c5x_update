@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 211,
-    "name": "5.8.2",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.2-universal.apk",
+    "vc": 212,
+    "name": "5.8.3",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.3-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.2-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.2-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.2-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.3-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.3-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.3-universal.apk"
     ],
-    "size": 2070566,
-    "sha256": "73c5823dc273f0ff76a7832bcf37d2cda2c65238075ee853ecb53f2a5cfd3f93",
-    "note": "修方向盘语音键黑屏：录音线程收不干净会一直攥着麦克风不放，同时又把原车唤醒放回去，两边抢一个麦把音频服务按死。现在停止时先强行解阻塞再退线程，最后才归还唤醒；上一轮没退完时拒绝再开第二轮。断开时浮窗直接显示原因，诊断报告里也加了小智日志。",
-    "apkName": "C5XLauncher-v5.8.2-universal.apk"
+    "size": 2447528,
+    "sha256": "32199516d5af9ea2c0451cdf1900ddd3decfd5e0cfef92f2cdfb36f7e9fde607",
+    "note": "设置里新增单独一项「语音助手」，点进去一页管四件事：总开关、怎么唤醒、播报音色、说话时降音。桌面 Dock 多一格语音助手，开了才显示、关了整格不占位，点它直接开口说话，不拉起原车语音。说话时浮窗左边挂小红那两张立绘，等你说时是「听」那张。",
+    "apkName": "C5XLauncher-v5.8.3-universal.apk"
   }
 }
