@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 220,
-    "name": "5.9.3",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.3-universal.apk",
+    "vc": 221,
+    "name": "5.9.4",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.4-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.3-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.3-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.3-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.4-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.4-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.4-universal.apk"
     ],
     "size": 2468008,
-    "sha256": "6da491f538dd91a2ce1723ec1ad4b29fea9fa8550dfff6544c68dc3fc1c51302",
-    "note": "修「添加壁纸看不到缩略图」：那道「存储里的图片」弹窗原来只有文件名和大小，现在改成带缩略图的图墙（七列，点开即可设为壁纸）；视频同理，扫描后直接铺首帧缩略图，点开即设为动态壁纸。",
-    "apkName": "C5XLauncher-v5.9.3-universal.apk"
+    "sha256": "c15d9137823d4a7a960dd683d5a97248a3d4b929cf8bb66c0a4169aa6403b8bd",
+    "note": "缩略图再修：图片改成当场解码不再走后台线程（4.4 上偶发回调丢失就一直空白），壁纸库里的 .img 也当图片显示了（之前认不出后缀，整排只显示「件」），格子里没解出来时先显示「图/影」占位。标题栏加了版本号；长按「← 上一级」可看缩略图自检（扫到多少、成功多少、失败多少、第一个失败是谁）。",
+    "apkName": "C5XLauncher-v5.9.4-universal.apk"
   }
 }
