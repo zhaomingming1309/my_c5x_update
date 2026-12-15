@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 225,
-    "name": "5.9.8",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.8-universal.apk",
+    "vc": 227,
+    "name": "5.10.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.0-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.8-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.8-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.8-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.0-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.0-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.0-universal.apk"
     ],
     "size": 2853105,
-    "sha256": "aa08649f73815c6c6dda786d05b9db8e326c5d67e39598831d028ef4ed09622e",
-    "note": "立绘三态：常态、聆听、没人理 40 秒打瞌睡（一碰就醒），三张按人物轮廓对齐，切换不跳；写实那套已撤，设置里的形象风格入口一并去掉。双指缩放改成锁定按下时尺寸的线性映射，拉多少变多少。",
-    "apkName": "C5XLauncher-v5.9.8-universal.apk"
+    "sha256": "f5eb4fb5cf6d4e309cf5881c6f182abb81231a8ceca7cbf869fdfdad23a9910b",
+    "note": "语音助手听得更稳（停顿容差 1.2 秒、单轮最长 15 秒、门限上限 650、2.6 秒没人声自动重开麦克风）；没做成的事一律出声答复；不再弹「取 token」这类过程提示；诊断里的点歌入口已撤。",
+    "apkName": "C5XLauncher-v5.10.0-universal.apk"
   }
 }
