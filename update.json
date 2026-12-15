@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 224,
-    "name": "5.9.7",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.7-universal.apk",
+    "vc": 225,
+    "name": "5.9.8",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.8-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.7-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.7-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.7-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.8-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.8-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.8-universal.apk"
     ],
-    "size": 2881777,
-    "sha256": "c93d5aacb8e68bd7e258d2f6200eb7a001a43aaac60b4dacaaaffa1ada53259d",
-    "note": "立绘三态：常态、聆听、无人理 40 秒打瞌睡（一碰就醒）；写实那套已撤。双指缩放改成锁定按下时尺寸的线性映射，不再越拉越快。",
-    "apkName": "C5XLauncher-v5.9.7-universal.apk"
+    "size": 2853105,
+    "sha256": "aa08649f73815c6c6dda786d05b9db8e326c5d67e39598831d028ef4ed09622e",
+    "note": "立绘三态：常态、聆听、没人理 40 秒打瞌睡（一碰就醒），三张按人物轮廓对齐，切换不跳；写实那套已撤，设置里的形象风格入口一并去掉。双指缩放改成锁定按下时尺寸的线性映射，拉多少变多少。",
+    "apkName": "C5XLauncher-v5.9.8-universal.apk"
   }
 }
