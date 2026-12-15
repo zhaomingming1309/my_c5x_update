@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 215,
-    "name": "5.8.6",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.6-universal.apk",
+    "vc": 216,
+    "name": "5.8.7",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.7-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.6-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.6-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.6-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.7-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.7-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.7-universal.apk"
     ],
     "size": 2451624,
-    "sha256": "3145883cf411f9857bae335a32c946315b8bcf26e90c7b2bc55df5c0d855cb34",
-    "note": "设置 → 诊断 里加了「存储明细」：把私有目录拆开算，静态壁纸、动态壁纸、歌词、临时缓存、编译产物、设置项各占多少，合计是多少，顺带能清临时缓存和歌词缓存。系统那边只给一个「数据 15MB」的总数，这下能对上号。",
-    "apkName": "C5XLauncher-v5.8.6-universal.apk"
+    "sha256": "835598a904648c6e346e994963f0c26c7fcc83f73e7439937caae7cb83739a80",
+    "note": "壁纸能新增了：图墙第一格改成带加号的「加图片」，点它扫 U 盘和车机存储里的图片直接导入（车机没文件管理器也能用）；顶部另有两条按钮，一条扫码导入、一条走系统文件选择。以前那个新增格塞在最后，7 张图正好铺满，被挤到第三行还被面板底边切掉，等于看不见。",
+    "apkName": "C5XLauncher-v5.8.7-universal.apk"
   }
 }
