@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 230,
-    "name": "5.10.3",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.3-universal.apk",
+    "vc": 231,
+    "name": "5.10.4",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.4-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.3-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.3-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.3-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.4-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.4-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.4-universal.apk"
     ],
     "size": 2853105,
-    "sha256": "42212cc59c11d65f343470fe4933077feb537217dde9ae9ae14825a3b08fbf46",
-    "note": "弹窗底衬加实底，浅色壁纸上字不再糊；子菜单点空白处可以退出；方向盘语音键那行直接显示现在归小智还是原车，点一下切换。",
-    "apkName": "C5XLauncher-v5.10.3-universal.apk"
+    "sha256": "0d5c4e987b5be8ca55f23c0435e9aa814347dc4640ab8d29b1299c83c060ba51",
+    "note": "子菜单改成桌面内的一层，不再开独立窗口：点空白处就能退出，返回键也退菜单，切换时不再整屏重排；设置里点子菜单不再弹提示气泡。",
+    "apkName": "C5XLauncher-v5.10.4-universal.apk"
   }
 }
