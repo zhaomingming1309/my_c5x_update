@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 232,
-    "name": "5.10.5",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.5-universal.apk",
+    "vc": 233,
+    "name": "5.10.6",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.6-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.5-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.5-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.5-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.6-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.6-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.6-universal.apk"
     ],
     "size": 2853105,
-    "sha256": "23fad3db076394bbd49199087fce384d2f8d4faf9fd96905aa073c8606bc2cea",
-    "note": "修语音助手面板叠层：切一次开关不再往上堆一层，点空白处直接关到底；面板行尾只留状态，不带操作提示。",
-    "apkName": "C5XLauncher-v5.10.5-universal.apk"
+    "sha256": "66565286a9264b6420942b101df21af545f357357b043b45bdda2db1ba39e1ed",
+    "note": "点开关只改那一行字，面板不再重建，所以不闪了；语音助手开关的大提示气泡也撤掉，设置项副标题不再带操作说明。",
+    "apkName": "C5XLauncher-v5.10.6-universal.apk"
   }
 }
