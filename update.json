@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 234,
-    "name": "5.10.7",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.7-universal.apk",
+    "vc": 235,
+    "name": "5.10.8",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.8-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.7-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.7-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.7-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.8-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.8-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.8-universal.apk"
     ],
     "size": 2857201,
-    "sha256": "a749701d5f9bcac857cbf3f2c16c6d96f68da2cc7dce7af30fdaeb42b2fa1e1b",
-    "note": "全面排查一版：后台线程弹提示不再闪退、壁纸广播和导航降音不再重复注册、退出桌面把定时任务和语音都收干净、语音线程异常不再拖垮进程、切夜间模式不再蹦提示；诊断页新增「崩溃日志」，崩过直接能看。",
-    "apkName": "C5XLauncher-v5.10.7-universal.apk"
+    "sha256": "580346a593c82c566d0a90398205fc5fc9976810ca7a9af0195568efeeac229a",
+    "note": "语音助手两个硬伤都修了：切立绘没在主线程上、一按就闪退；4.4 不认小智服务的新证书、连上就断。另外打开播放器会先判一次音源（不再显示成 U 盘），第一首歌也有歌词了，歌词换句快了半拍。",
+    "apkName": "C5XLauncher-v5.10.8-universal.apk"
   }
 }
