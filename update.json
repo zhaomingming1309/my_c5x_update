@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 214,
-    "name": "5.8.5",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.5-universal.apk",
+    "vc": 215,
+    "name": "5.8.6",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.6-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.5-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.5-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.5-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.6-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.6-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.6-universal.apk"
     ],
-    "size": 2447528,
-    "sha256": "0ac9c7b7fbeec1b2b6249a7f315104a8a46664372a0490bf4313c5cedfe898b0",
-    "note": "修「设置里找不到语音助手」：之前几版都加在清新主题那套老面板里，可齿轮入口早就统一走 DotaSkin 的「左分类＋右列表」面板，那份代码没人调。现在「外观」分类第一行就是语音助手，「声音」分类里也有一行。改完一项会把这一页重铺一遍，新值立刻写在行尾。",
-    "apkName": "C5XLauncher-v5.8.5-universal.apk"
+    "size": 2451624,
+    "sha256": "3145883cf411f9857bae335a32c946315b8bcf26e90c7b2bc55df5c0d855cb34",
+    "note": "设置 → 诊断 里加了「存储明细」：把私有目录拆开算，静态壁纸、动态壁纸、歌词、临时缓存、编译产物、设置项各占多少，合计是多少，顺带能清临时缓存和歌词缓存。系统那边只给一个「数据 15MB」的总数，这下能对上号。",
+    "apkName": "C5XLauncher-v5.8.6-universal.apk"
   }
 }
