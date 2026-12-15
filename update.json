@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 213,
-    "name": "5.8.4",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.4-universal.apk",
+    "vc": 214,
+    "name": "5.8.5",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.5-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.4-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.4-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.4-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.5-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.5-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.5-universal.apk"
     ],
     "size": 2447528,
-    "sha256": "2a92afc0036f03c4306d10ac90ed699b854e971847b2e1912a4552223eb6a3f0",
-    "note": "桌面形象改成立绘常驻：完全透明底、不显示文字、单指拖动、两指缩放（直接跟手，无动画）、轻点开口说话，位置和大小会记住。设置里的「语音助手」挪到列表第一项。",
-    "apkName": "C5XLauncher-v5.8.4-universal.apk"
+    "sha256": "0ac9c7b7fbeec1b2b6249a7f315104a8a46664372a0490bf4313c5cedfe898b0",
+    "note": "修「设置里找不到语音助手」：之前几版都加在清新主题那套老面板里，可齿轮入口早就统一走 DotaSkin 的「左分类＋右列表」面板，那份代码没人调。现在「外观」分类第一行就是语音助手，「声音」分类里也有一行。改完一项会把这一页重铺一遍，新值立刻写在行尾。",
+    "apkName": "C5XLauncher-v5.8.5-universal.apk"
   }
 }
