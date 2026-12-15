@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 216,
-    "name": "5.8.7",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.7-universal.apk",
+    "vc": 217,
+    "name": "5.9.0",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.0-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.8.7-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.8.7-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.8.7-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.0-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.0-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.0-universal.apk"
     ],
-    "size": 2451624,
-    "sha256": "835598a904648c6e346e994963f0c26c7fcc83f73e7439937caae7cb83739a80",
-    "note": "壁纸能新增了：图墙第一格改成带加号的「加图片」，点它扫 U 盘和车机存储里的图片直接导入（车机没文件管理器也能用）；顶部另有两条按钮，一条扫码导入、一条走系统文件选择。以前那个新增格塞在最后，7 张图正好铺满，被挤到第三行还被面板底边切掉，等于看不见。",
-    "apkName": "C5XLauncher-v5.8.7-universal.apk"
+    "size": 2459816,
+    "sha256": "44c353fdd0076199524571e2efa8de3b0aa48d2e07f54faaa35a4039df92c991",
+    "note": "新增自带文件管理器：设置 → 桌面 → 文件管理。能浏览内部存储和 U 盘，图片可预览/设为静态壁纸/存进壁纸库/删除，视频取首帧后可设为动态壁纸，音频直接交给桌面播放，apk 能拉起安装器。壁纸面板也加了「打开文件管理」入口。",
+    "apkName": "C5XLauncher-v5.9.0-universal.apk"
   }
 }
