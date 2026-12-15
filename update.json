@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 217,
-    "name": "5.9.0",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.0-universal.apk",
+    "vc": 218,
+    "name": "5.9.1",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.1-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.0-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.0-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.0-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.9.1-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.9.1-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.9.1-universal.apk"
     ],
-    "size": 2459816,
-    "sha256": "44c353fdd0076199524571e2efa8de3b0aa48d2e07f54faaa35a4039df92c991",
-    "note": "新增自带文件管理器：设置 → 桌面 → 文件管理。能浏览内部存储和 U 盘，图片可预览/设为静态壁纸/存进壁纸库/删除，视频取首帧后可设为动态壁纸，音频直接交给桌面播放，apk 能拉起安装器。壁纸面板也加了「打开文件管理」入口。",
-    "apkName": "C5XLauncher-v5.9.0-universal.apk"
+    "size": 2463912,
+    "sha256": "e4bcc5c423593bd4ab26884782056f65ff111edff41517688f77ff25d30c30b3",
+    "note": "文件管理新增「已安装软件」：只列第三方应用（系统应用和 com.hsae.* 那批全部过滤），单击看详情（包名/版本/大小/更新时间/安装位置，可打开或卸载），长按直接卸载。图片和视频行现在显示缩略图，视频取首帧。",
+    "apkName": "C5XLauncher-v5.9.1-universal.apk"
   }
 }
