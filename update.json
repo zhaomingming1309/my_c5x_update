@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 235,
-    "name": "5.10.8",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.8-universal.apk",
+    "vc": 236,
+    "name": "5.10.9",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.9-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.8-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.8-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.8-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.9-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.9-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.9-universal.apk"
     ],
     "size": 2857201,
-    "sha256": "580346a593c82c566d0a90398205fc5fc9976810ca7a9af0195568efeeac229a",
-    "note": "语音助手两个硬伤都修了：切立绘没在主线程上、一按就闪退；4.4 不认小智服务的新证书、连上就断。另外打开播放器会先判一次音源（不再显示成 U 盘），第一首歌也有歌词了，歌词换句快了半拍。",
-    "apkName": "C5XLauncher-v5.10.8-universal.apk"
+    "sha256": "3dd4d45c152d6e39bf83ea9e84d580f05fb09b3f3ad7b7ee794bc78c9bb00985",
+    "note": "语音助手三处：办完车内功能不再换成原车的嗓子（这一句交给小智用同一个音色说）；放歌时不再被音乐叫醒自己说个不停——开麦前先把音乐压低、门限抬一档、放歌时一轮说完就收；说话期间音乐一定会降下来。",
+    "apkName": "C5XLauncher-v5.10.9-universal.apk"
   }
 }
