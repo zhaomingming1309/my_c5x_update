@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 240,
-    "name": "5.10.13",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.13-universal.apk",
+    "vc": 241,
+    "name": "5.10.14",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.14-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.13-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.13-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.13-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.14-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.14-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.14-universal.apk"
     ],
     "size": 2861297,
-    "sha256": "8dbb6138b57a228487201582dd134bca16250c3649fc0115370710fcdf79374a",
-    "note": "版式按视觉稿重排（只动了暗场，卡尔那套一点没碰）：时钟 166px 落到左上 44/74；Dock 收成一条 92 高的窄条，图标 25、字 14，居中占比 0.583；立绘放大到 520 见方靠右下；播放浮层改成左封面 340 + 右歌词两栏，歌名 44；顶栏的空调/风速/风向下拉换成近黑面板加青边，选中项青底青字；设置里的菜单从石板灰改到暗场色板。",
-    "apkName": "C5XLauncher-v5.10.13-universal.apk"
+    "sha256": "db09564eec03541ba8330088535611ada4efc519715921ac33f03f5eb03c8ff0",
+    "note": "Dock 图标下面统一两个字：系统桌面改成桌面、语音助手改成助手，自定义按钮用软件名前两个字（超过两个字的才截，遇生僻字不拆半个）。自定义按钮的图标尺寸跟着暗场 Dock 收到 25，不再撑破那条窄条。",
+    "apkName": "C5XLauncher-v5.10.14-universal.apk"
   }
 }
