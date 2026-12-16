@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 238,
-    "name": "5.10.11",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.11-universal.apk",
+    "vc": 239,
+    "name": "5.10.12",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.12-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.11-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.11-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.11-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.12-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.12-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.12-universal.apk"
     ],
     "size": 2861297,
-    "sha256": "e09ff6ba427ead2e43f372c1b96bb9365fa6e8fb76d6624e31a442f12b74d56d",
-    "note": "整块桌面换成暗场：底色压到近黑，全屏只留一支青色强调色。顶栏石板改成去色压暗的暗青，空调关闭时不再用橙色、改用青的暗调；Dock 从白色半透明胶囊换成近黑壳加青描边；弹窗不再跟着壁纸亮度翻转成深色字，固定暗底亮字；时钟从暖灰换成干净的白。版式和操作一行没动，功能逻辑没有改动。",
-    "apkName": "C5XLauncher-v5.10.11-universal.apk"
+    "sha256": "083f00c4d3ea8b49a76db010289d97e0fb41ed2a7abb2124008a16b6d34629b3",
+    "note": "顶栏回到原来的冰霜蓝 / 熔岩红原色：贴图不再去色压暗，空调开时是原来的蓝 4098FF、关时是原来的橙 FF5C24，选中块的色雾和风向云发光也一并回滚。桌面的其余暗场部分保留：Dock 近黑壳加青描边、弹窗固定暗底亮字、时钟干净的白。版式和操作没动。",
+    "apkName": "C5XLauncher-v5.10.12-universal.apk"
   }
 }
