@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 241,
-    "name": "5.10.14",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.14-universal.apk",
+    "vc": 242,
+    "name": "5.10.15",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.15-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.14-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.14-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.14-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.15-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.15-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.15-universal.apk"
     ],
-    "size": 2861297,
-    "sha256": "db09564eec03541ba8330088535611ada4efc519715921ac33f03f5eb03c8ff0",
-    "note": "Dock 图标下面统一两个字：系统桌面改成桌面、语音助手改成助手，自定义按钮用软件名前两个字（超过两个字的才截，遇生僻字不拆半个）。自定义按钮的图标尺寸跟着暗场 Dock 收到 25，不再撑破那条窄条。",
-    "apkName": "C5XLauncher-v5.10.14-universal.apk"
+    "size": 2865393,
+    "sha256": "5e4077b5118c1401a77078af12366bef55c4cf9073a4bfaa3a3c28cd0ec47f03",
+    "note": "设置 → 诊断 里多一行「红绿灯探针」。它只听 3366 端口，不发包、不解析，把收到的 UDP 报文原样摊在屏幕上：本机 IP、绑定状态、已收包数、每个包的来源与长度、以及前 300 多字节的可读内容。用来看手机端「红绿灯领航」到底有没有往车机发东西。测完记得点关闭，占着这个口小雪可能起不来。其余功能没动。",
+    "apkName": "C5XLauncher-v5.10.15-universal.apk"
   }
 }
