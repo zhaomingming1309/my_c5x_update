@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 239,
-    "name": "5.10.12",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.12-universal.apk",
+    "vc": 240,
+    "name": "5.10.13",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.13-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.12-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.12-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.12-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.13-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.13-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.13-universal.apk"
     ],
     "size": 2861297,
-    "sha256": "083f00c4d3ea8b49a76db010289d97e0fb41ed2a7abb2124008a16b6d34629b3",
-    "note": "顶栏回到原来的冰霜蓝 / 熔岩红原色：贴图不再去色压暗，空调开时是原来的蓝 4098FF、关时是原来的橙 FF5C24，选中块的色雾和风向云发光也一并回滚。桌面的其余暗场部分保留：Dock 近黑壳加青描边、弹窗固定暗底亮字、时钟干净的白。版式和操作没动。",
-    "apkName": "C5XLauncher-v5.10.12-universal.apk"
+    "sha256": "8dbb6138b57a228487201582dd134bca16250c3649fc0115370710fcdf79374a",
+    "note": "版式按视觉稿重排（只动了暗场，卡尔那套一点没碰）：时钟 166px 落到左上 44/74；Dock 收成一条 92 高的窄条，图标 25、字 14，居中占比 0.583；立绘放大到 520 见方靠右下；播放浮层改成左封面 340 + 右歌词两栏，歌名 44；顶栏的空调/风速/风向下拉换成近黑面板加青边，选中项青底青字；设置里的菜单从石板灰改到暗场色板。",
+    "apkName": "C5XLauncher-v5.10.13-universal.apk"
   }
 }
