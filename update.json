@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 236,
-    "name": "5.10.9",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.9-universal.apk",
+    "vc": 237,
+    "name": "5.10.10",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.10-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.9-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.9-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.9-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.10-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.10-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.10-universal.apk"
     ],
     "size": 2857201,
-    "sha256": "3dd4d45c152d6e39bf83ea9e84d580f05fb09b3f3ad7b7ee794bc78c9bb00985",
-    "note": "语音助手三处：办完车内功能不再换成原车的嗓子（这一句交给小智用同一个音色说）；放歌时不再被音乐叫醒自己说个不停——开麦前先把音乐压低、门限抬一档、放歌时一轮说完就收；说话期间音乐一定会降下来。",
-    "apkName": "C5XLauncher-v5.10.9-universal.apk"
+    "sha256": "1bfaf751d583adfd94126c875eda33524949d2c36b367bbff9e2510c78d3fc67",
+    "note": "这一版只做性能，界面和操作没变：空调状态读取不再每秒重查十几次反射方法；原车语音状态的轮询也不再每次重新找类找方法（方控监视 300ms 一轮、TTS 轮询 120ms 一轮，是最费 CPU 的一处）；桌面字体扫描每秒不再生成临时字符串；播放器进度那行只在秒数真变了才重写；顶栏风向/雪花小图不再每次重建。",
+    "apkName": "C5XLauncher-v5.10.10-universal.apk"
   }
 }
