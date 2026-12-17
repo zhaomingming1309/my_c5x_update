@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 252,
-    "name": "5.10.25",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.25-universal.apk",
+    "vc": 253,
+    "name": "5.10.26",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.26-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.25-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.25-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.25-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.26-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.26-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.26-universal.apk"
     ],
     "size": 2873585,
-    "sha256": "17e92dce7b3cf75dd8a468eb09ac9b416e5150527943087c06c0ebf610d9d7e8",
-    "note": "红绿灯从一张小卡改成一块副屏。小雪那套是系统悬浮窗 + 设置里几档固定大小，位置钉死在角落，还得单独开「显示在其他应用上层」，被清理就没了；这里不学它做悬浮窗，直接挂在桌面自己的层上，桌面在它就在。副屏分三行：顶行写「红绿灯领航」和这次给哪个方向的灯（直行 / 左转 / 右转 / 掉头），中间三灯柱 + 大数字倒计时，下面写距离和限速，直行和左转灯色不一样时多挂一行另一条，不会只报一个。手势跟立绘一样：按住拖位置，两指捏大小（0.55 到 2 倍），松手落盘，下次开机还是你摆的那个位置。没数据就整块不显示——手机端停 3.5 秒、这一相位过完、距离超过 800 米、这个路口当前没灯，都不显示，不挂假东西。设置页里新增「红绿灯领航」开关，关掉桌面就完全不碰 3366。",
-    "apkName": "C5XLauncher-v5.10.25-universal.apk"
+    "sha256": "43bbe54044f63ae4f9d4e58507b95fc29e083255d381078730fd4fccfd8a0365",
+    "note": "副屏的版式返工，动的是画出来才对得起眼睛的那几处。① 三盏灯原来裸着铺开、又被居中到更高的容器里，绿灯会掉到「前方 xx 米」那一行旁边，看着是三颗散点不是一根灯柱 —— 现在装进一个竖胶囊外壳，就是一根真的信号灯柱。② 「秒」原来 bottomMargin 0.026H，吊在数字中间偏上的位置发飘，改成跟数字底边对齐、间距收窄。③ 最小宽 0.46H 比内容宽出去 90px，加上灯柱和数字贴左，右侧空一大块，现在 0.36H 且整组居中。④ 熄灭的灯从 0x2A 提到 0x3A，之前压在深底上变成红棕/土黄，认不出哪盏是红灯。⑤ 右边距改按屏宽算，0.03H 在 1920 宽的屏上只有 21px，贴着边。",
+    "apkName": "C5XLauncher-v5.10.26-universal.apk"
   }
 }
