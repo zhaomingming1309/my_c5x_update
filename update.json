@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 243,
-    "name": "5.10.16",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.16-universal.apk",
+    "vc": 244,
+    "name": "5.10.17",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.17-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.16-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.16-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.16-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.17-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.17-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.17-universal.apk"
     ],
     "size": 2865393,
-    "sha256": "7286569fc7ce38c0f2cffd139ee37c2274122ba55ae85be821d863127e7a4bf5",
-    "note": "语音这条修了三处。一、空调：以前「空调」类的话它听不出来就甩给云端，云端只会回「我控制不了空调」，可这头其实能做 —— 现在是本地说清楚能做什么，不再谎报也不能再乱答。另外空调接口没连上时不再先说「好，调到24度」，改成老实报没做成。二、说话压音乐：原车 TTS 那条播报路径以前完全不压音乐，放歌时根本听不清，现在也压（媒体流和语音流分开，压不到它自己）；设置 → 语音助手 里多一行「原车播报也压音乐」，真遇到把语音也压小的固件可以关掉。三、方向盘语音键：除了原来每 300ms 问一次原车语音起没起，现在方控要是把 keycode 直接发到前台也能立刻接住。诊断页 → 语音助手 里多一行实时读数，按一下键能看出断在哪。其余没动。",
-    "apkName": "C5XLauncher-v5.10.16-universal.apk"
+    "sha256": "d58c506683886b642b840860671702fc34a7115a504dedda67d00f2896dd19f3",
+    "note": "方控语音键这条再往下挖了一层。上一版只问 isVrStarted（原车是不是开着 VR 会话），但现场读数是 vr/wake/sp 全 false、按键累计 0 —— 很可能方控压根不是开 VR 会话，而是先开一条唤醒录音等你说话。现在三个状态（isVrStarted / isWakeUpStarted / isSpeechStarted）任一变成真都算「这一下被叫起来了」，会立刻接管。诊断页「实时」那一行也改成三个值一起显示。其余没动。",
+    "apkName": "C5XLauncher-v5.10.17-universal.apk"
   }
 }
