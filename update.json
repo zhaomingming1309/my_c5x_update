@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 251,
-    "name": "5.10.24",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.24-universal.apk",
+    "vc": 252,
+    "name": "5.10.25",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.25-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.24-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.24-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.24-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.25-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.25-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.25-universal.apk"
     ],
     "size": 2873585,
-    "sha256": "4facfad28ac3d4f3fb5aad3ed935e856cf9e74dfe044de29ff6e6e507c5469d6",
-    "note": "把上上版那个「取第一个相位」的错改了。手机端红绿灯领航的包里读到了枚举真值：灯色 0 无灯 / 1 红 / 2 绿 / 3 黄 / 4 黄闪，方向 0 无 / 1 左转 / 2 直行 / 3 右转 / 4 掉头——注意 1 是左转、2 才是直行，跟直觉反的，之前那张卡默认显示第一个相位，等于你直行的时候它在报左转灯，路口一旦分开放行就会显示错。现在改成优先认直行那个相位；两个方向灯色不一样时，副标题会补一句「左转 红 20s」，不再闷掉。另外三件事一起改了：无灯（0）不再挂一盏灰灯；黄闪（4）不报秒数，直接写「闪」，因为那时候的倒计时是假的；探针页的解析行改成逐相位摊开，左转直行各剩多少秒一眼能对。",
-    "apkName": "C5XLauncher-v5.10.24-universal.apk"
+    "sha256": "17e92dce7b3cf75dd8a468eb09ac9b416e5150527943087c06c0ebf610d9d7e8",
+    "note": "红绿灯从一张小卡改成一块副屏。小雪那套是系统悬浮窗 + 设置里几档固定大小，位置钉死在角落，还得单独开「显示在其他应用上层」，被清理就没了；这里不学它做悬浮窗，直接挂在桌面自己的层上，桌面在它就在。副屏分三行：顶行写「红绿灯领航」和这次给哪个方向的灯（直行 / 左转 / 右转 / 掉头），中间三灯柱 + 大数字倒计时，下面写距离和限速，直行和左转灯色不一样时多挂一行另一条，不会只报一个。手势跟立绘一样：按住拖位置，两指捏大小（0.55 到 2 倍），松手落盘，下次开机还是你摆的那个位置。没数据就整块不显示——手机端停 3.5 秒、这一相位过完、距离超过 800 米、这个路口当前没灯，都不显示，不挂假东西。设置页里新增「红绿灯领航」开关，关掉桌面就完全不碰 3366。",
+    "apkName": "C5XLauncher-v5.10.25-universal.apk"
   }
 }
