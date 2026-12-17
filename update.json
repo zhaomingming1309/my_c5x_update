@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 255,
-    "name": "5.10.28",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.28-universal.apk",
+    "vc": 256,
+    "name": "5.10.29",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.29-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.28-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.28-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.28-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.29-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.29-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.29-universal.apk"
     ],
     "size": 2877681,
-    "sha256": "4d79a83fa64a63830849f01b81414adbe76b8ed2e0c3bc0eee318cd20094d07c",
-    "note": "副屏改成手机端浮窗那条横杠。原来是自己想的三行竖卡（标题/灯柱+大字秒/两行副标题），现在是：限速圈 → 距离 → 每个方向一盏灯 + 同色读秒，横排一条。① 灯变成「彩色实心圆 + 白箭头」，箭头在圆里看得清是左转还是直行，不再是深底上飘着的一根细箭头。② 读秒数字跟灯色走：红灯红字、绿灯绿字、黄灯黄字，颜色取自浮窗截图像素（红 #FE3B35 / 绿 #21DB70）。③ 每个相位独立成一组、按报文顺序并排，不再挑一个主相位压制另一个。④ 限速为 0 时整圈收起来不占位。⑤ 距离的「米」缩成半字号。底色用浮窗夜间版的纯黑，圆角等于高度一半。",
-    "apkName": "C5XLauncher-v5.10.28-universal.apk"
+    "sha256": "59121807175d075a7aa3c99931f284eabd6a74d296bab40d355f3a7092ddf2d3",
+    "note": "无灯不显示。报文里 curState=0 的相位以前会画成一个灰圆配一个灰「0」，白占一块地方；现在这类相位直接跳过，不占位置也不留灰壳。如果这个路口所有相位都是无灯，整条横杠不出现，桌面上什么都不多。条宽本来就跟着相位数量走：一个方向 508px、两个方向 792px、三个方向 1075px，右边缘钉死不动，宽度全往左长，所以组数变了右上是稳的，不会整个条左右横移。",
+    "apkName": "C5XLauncher-v5.10.29-universal.apk"
   }
 }
