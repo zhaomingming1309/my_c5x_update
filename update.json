@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 250,
-    "name": "5.10.23",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.23-universal.apk",
+    "vc": 251,
+    "name": "5.10.24",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.24-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.23-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.23-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.23-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.24-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.24-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.24-universal.apk"
     ],
-    "size": 2869489,
-    "sha256": "2081293282f9851d44d02a30153eaae7f0d7da166ba7f2fe70f877b351beb90e",
-    "note": "红绿灯小卡改成真信号灯的样子：左边竖排红黄绿三盏，只点亮当前那一盏，其余压暗，一眼能认出这是灯，不是个不知代表什么的色点。右边还是剩余秒数，下面一行距离。另外解决了一个会打架的地方——小雪导航那个副屏接收端绑的也是 3366 口，两个都开着就是同一个口上抢包。所以开关从「开/关」改成三档：自动 / 强制开 / 强制关，默认是自动。自动的意思是：车机上装着小雪就让给它，卸了才由桌面自己收。这样以后你把小雪装回来，桌面会自动退开，不会悄悄把它顶掉；反过来哪天不用小雪了，桌面自动接管，不用再手动点一次。诊断页那一行会直接写清楚现在处在哪一档、为什么。",
-    "apkName": "C5XLauncher-v5.10.23-universal.apk"
+    "size": 2873585,
+    "sha256": "4facfad28ac3d4f3fb5aad3ed935e856cf9e74dfe044de29ff6e6e507c5469d6",
+    "note": "把上上版那个「取第一个相位」的错改了。手机端红绿灯领航的包里读到了枚举真值：灯色 0 无灯 / 1 红 / 2 绿 / 3 黄 / 4 黄闪，方向 0 无 / 1 左转 / 2 直行 / 3 右转 / 4 掉头——注意 1 是左转、2 才是直行，跟直觉反的，之前那张卡默认显示第一个相位，等于你直行的时候它在报左转灯，路口一旦分开放行就会显示错。现在改成优先认直行那个相位；两个方向灯色不一样时，副标题会补一句「左转 红 20s」，不再闷掉。另外三件事一起改了：无灯（0）不再挂一盏灰灯；黄闪（4）不报秒数，直接写「闪」，因为那时候的倒计时是假的；探针页的解析行改成逐相位摊开，左转直行各剩多少秒一眼能对。",
+    "apkName": "C5XLauncher-v5.10.24-universal.apk"
   }
 }
