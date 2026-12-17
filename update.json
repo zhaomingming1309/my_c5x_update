@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 248,
-    "name": "5.10.21",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.21-universal.apk",
+    "vc": 249,
+    "name": "5.10.22",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.22-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.21-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.21-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.21-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.22-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.22-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.22-universal.apk"
     ],
     "size": 2869489,
-    "sha256": "ca2c08f4c39b540f5d1e9d0486ca82bc0b0835e876caa065504fa09bde5e3485",
-    "note": "红绿灯探针加了「发到手机」。点一下车机会开个网页，手机连同一 WiFi 打开就能看全文，长按复制或者下载 txt，不用对着车机屏抄。发之前先把报文按类别分开收：以前只留最近 8 条混在一起，而心跳三百毫秒一条，几秒钟就把红绿灯那个包挤没了，发出去全是心跳等于没用；现在红绿灯包单独留 14 条、心跳只留 2 条当样本。探针页也多了一行「心跳 N 个 / 红绿灯 M 个」，有红绿灯包就优先摊在屏幕上。如果一条红绿灯包都没有，报告里会直接写清楚是哪种没有：心跳在涨说明链路是通的、只是手机端没有红绿灯数据可发；连心跳都没有就是手机根本没在往车机发。",
-    "apkName": "C5XLauncher-v5.10.21-universal.apk"
+    "sha256": "e4e3a20a5885296d9a59e44cbe87923d81bb06d5e7c804b94a9c1bd4e7bda386",
+    "note": "红绿灯真正上桌面了。桌面右侧挂一张小卡：左边一个圆点显示灯色，右边大字是还剩几秒，下面一行是到路口的距离。只在有数据时出现，手机端一停三秒半就自己收起来，不占地方也不挡事。报文里的字段全部按上次抓到的真实包来解：距离按米，剩余秒数用报文自己的两个时间戳相减，车机时钟跟它差着四十多秒，拿本地时间算会整体偏掉。红灯那个值是 1，你现场确认过的；绿灯和黄色的值还没样本，先按常识排着，并在代码里标了未验证——真在路上发现颜色不对，诊断页的红绿灯探针里新加了一行「解析 红/绿/黄 + 剩余 + 距离 + 相位」，一眼能看出是字段错还是显示错。诊断页多了「红绿灯提示」开关，关掉就把 3366 口让出来，小雪要用的时候不至于抢不上。",
+    "apkName": "C5XLauncher-v5.10.22-universal.apk"
   }
 }
