@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 249,
-    "name": "5.10.22",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.22-universal.apk",
+    "vc": 250,
+    "name": "5.10.23",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.23-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.22-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.22-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.22-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.23-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.23-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.23-universal.apk"
     ],
     "size": 2869489,
-    "sha256": "e4e3a20a5885296d9a59e44cbe87923d81bb06d5e7c804b94a9c1bd4e7bda386",
-    "note": "红绿灯真正上桌面了。桌面右侧挂一张小卡：左边一个圆点显示灯色，右边大字是还剩几秒，下面一行是到路口的距离。只在有数据时出现，手机端一停三秒半就自己收起来，不占地方也不挡事。报文里的字段全部按上次抓到的真实包来解：距离按米，剩余秒数用报文自己的两个时间戳相减，车机时钟跟它差着四十多秒，拿本地时间算会整体偏掉。红灯那个值是 1，你现场确认过的；绿灯和黄色的值还没样本，先按常识排着，并在代码里标了未验证——真在路上发现颜色不对，诊断页的红绿灯探针里新加了一行「解析 红/绿/黄 + 剩余 + 距离 + 相位」，一眼能看出是字段错还是显示错。诊断页多了「红绿灯提示」开关，关掉就把 3366 口让出来，小雪要用的时候不至于抢不上。",
-    "apkName": "C5XLauncher-v5.10.22-universal.apk"
+    "sha256": "2081293282f9851d44d02a30153eaae7f0d7da166ba7f2fe70f877b351beb90e",
+    "note": "红绿灯小卡改成真信号灯的样子：左边竖排红黄绿三盏，只点亮当前那一盏，其余压暗，一眼能认出这是灯，不是个不知代表什么的色点。右边还是剩余秒数，下面一行距离。另外解决了一个会打架的地方——小雪导航那个副屏接收端绑的也是 3366 口，两个都开着就是同一个口上抢包。所以开关从「开/关」改成三档：自动 / 强制开 / 强制关，默认是自动。自动的意思是：车机上装着小雪就让给它，卸了才由桌面自己收。这样以后你把小雪装回来，桌面会自动退开，不会悄悄把它顶掉；反过来哪天不用小雪了，桌面自动接管，不用再手动点一次。诊断页那一行会直接写清楚现在处在哪一档、为什么。",
+    "apkName": "C5XLauncher-v5.10.23-universal.apk"
   }
 }
