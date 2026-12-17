@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 245,
-    "name": "5.10.18",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.18-universal.apk",
+    "vc": 246,
+    "name": "5.10.19",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.19-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.18-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.18-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.18-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.19-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.19-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.19-universal.apk"
     ],
     "size": 2865393,
-    "sha256": "a4057bf2607d2e4809306be36e5bf126dee837fbb4b82bee4a5f57114496e381",
-    "note": "找到空调「开关和内循环能用、风速风向温度都不行」的总根子：读空调状态的那个函数把「读不到」压成了 false，于是所有「先读一下、和想要的比一比」的判断全被判成「已经是目标状态」，一个按键都不发。具体表现：关空调和切外循环其实一直没发出去过（嘴上答应，手上没动），风速读不到档位被当成 0 档所以「大一点」写成了 1 档，温度读不到左温第一轮就退出，风向读不到风门状态第一轮就退出。现在读不到就不再假设，该按就按：关空调、外循环会真的发键；风速读不到档位就按一格加减键；温度读不到左温就减到底再往上数（0.5 度一档）。风向读不到当前风门真的没法对齐，改成老实说「读不准，别动它」，不再谎报。另外设置 → 诊断 多一行「空调读接口」，点开能看每个读接口到底返什么、有没有绝对值写接口。",
-    "apkName": "C5XLauncher-v5.10.18-universal.apk"
+    "sha256": "8e1d65071ee413175fc0baa8bd1e07bc1cdc3da89942278156741fb33fe25d19",
+    "note": "修「打开播放器不出歌词、按一下下一曲才出来」。根子在播放面板是点开才建的：桌面一启动歌就在放，歌词在面板建好之前就加载完了，那时没有面板可贴，结果丢掉；而之后只有「换歌」才会重新加载歌词（原车和蓝牙这两条路都不看播放面板开没开），所以第一首永远显示暂无歌词，切下一首才正常。现在面板一建好就主动补一次：手上有现成的歌词直接贴，没有就补加载一次，不用切歌也不用重新联网。顺手修掉一个隐患：中途切歌时上一首的加载结果会把新歌的歌词覆盖掉。",
+    "apkName": "C5XLauncher-v5.10.19-universal.apk"
   }
 }
