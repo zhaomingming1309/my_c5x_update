@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 257,
-    "name": "5.10.30",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.30-universal.apk",
+    "vc": 258,
+    "name": "5.10.31",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.31-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.30-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.30-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.30-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.31-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.31-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.31-universal.apk"
     ],
-    "size": 3124136,
-    "sha256": "a522f75bab856bd7c0afd13fe2928426faedfcb670b18f1c0a666f5c7876af23",
-    "note": "副屏跟着车机日夜走：夜里纯黑底浅色读秒，白天纯白底深色读秒加深色距离字，对齐手机端那套明暗两版浮窗。加了播报：声音是手机端「红绿灯领航」包里那套原声（噔噔、请起步、左转请起步、噔噔请起步、路口绿灯可过、请减速等灯），不是合成机器音。播报时把正在放的音乐压到设置里那个百分比，报完自动还原。触发规则按报文自判：红或黄变绿、且距离 260 米以上报「路口绿灯可过」，否则按方向报起步提醒；变红且 260 米内报减速提醒，超过 90 米报「请减速等灯」，否则「噔噔」，每段红灯只提醒一次。原版这个时机是服务端算的、车机收不到，所以只能自判，实车效果未必和手机端一字不差。右转、掉头箭头保留。设置页加了「红绿灯播报」开关和「试听播报」，方便不上车先验声音。",
-    "apkName": "C5XLauncher-v5.10.30-universal.apk"
+    "size": 3128232,
+    "sha256": "19cc9aabe0db405ccafa7e8ee0e5b9c77934bfd0477cc8eb95968cb8bc63db76",
+    "note": "探针升级：以前只认「红绿灯」和「心跳」两类包，手机端读自己浮窗发出来的那类（type=render，flyver 4.3-viewreader）全被当成认不出扔掉了，之前你截图里那 27 个认不出就是它。现在单独识别、单独计数、单独显示，条数按心跳/红绿灯/浮窗三个分开报。同时把 light 报文里两个从来没读过的字段解析出来了：events（路口事件，带 type/距离/限速/区间长度）和 guidelane（车道导向码数组），诊断页会直接摊成「事件 电子眼(1) 距180米 限60」和「车道 2 1 3 共3条」这样的行。这一版只做诊断可见，副屏不画车道也不播电子眼——先拿真实报文确认这两块到底有没有内容、type 实际出现过哪几个值，再决定形态，不然又是靠猜。",
+    "apkName": "C5XLauncher-v5.10.31-universal.apk"
   }
 }
