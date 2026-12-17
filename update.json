@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 254,
-    "name": "5.10.27",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.27-universal.apk",
+    "vc": 255,
+    "name": "5.10.28",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.28-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.27-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.27-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.27-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.28-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.28-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.28-universal.apk"
     ],
     "size": 2877681,
-    "sha256": "d6484f852c80c733557b9cf7cb6555ef48c23cbbe3c8621c0d34e780a93b9f1a",
-    "note": "灯柱换成方向箭头。之前三盏一律是圆点，红绿灯本身不告诉你它管哪条车道，得靠右上角那两个字。现在按 flowDir 画：直行↑、左转←、右转→、掉头走 U 形、方向未知退回圆灯。报文里直行红、左转绿这种组合，箭头形状一出来就知道这盏是给你的还是给左转道的。熄灭的灯同时从 0x3A 提到 0x46，箭头比圆点面积小，同透明度下压得更没影。",
-    "apkName": "C5XLauncher-v5.10.27-universal.apk"
+    "sha256": "4d79a83fa64a63830849f01b81414adbe76b8ed2e0c3bc0eee318cd20094d07c",
+    "note": "副屏改成手机端浮窗那条横杠。原来是自己想的三行竖卡（标题/灯柱+大字秒/两行副标题），现在是：限速圈 → 距离 → 每个方向一盏灯 + 同色读秒，横排一条。① 灯变成「彩色实心圆 + 白箭头」，箭头在圆里看得清是左转还是直行，不再是深底上飘着的一根细箭头。② 读秒数字跟灯色走：红灯红字、绿灯绿字、黄灯黄字，颜色取自浮窗截图像素（红 #FE3B35 / 绿 #21DB70）。③ 每个相位独立成一组、按报文顺序并排，不再挑一个主相位压制另一个。④ 限速为 0 时整圈收起来不占位。⑤ 距离的「米」缩成半字号。底色用浮窗夜间版的纯黑，圆角等于高度一半。",
+    "apkName": "C5XLauncher-v5.10.28-universal.apk"
   }
 }
