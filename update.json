@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 246,
-    "name": "5.10.19",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.19-universal.apk",
+    "vc": 247,
+    "name": "5.10.20",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.20-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.19-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.19-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.19-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.20-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.20-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.20-universal.apk"
     ],
     "size": 2865393,
-    "sha256": "8e1d65071ee413175fc0baa8bd1e07bc1cdc3da89942278156741fb33fe25d19",
-    "note": "修「打开播放器不出歌词、按一下下一曲才出来」。根子在播放面板是点开才建的：桌面一启动歌就在放，歌词在面板建好之前就加载完了，那时没有面板可贴，结果丢掉；而之后只有「换歌」才会重新加载歌词（原车和蓝牙这两条路都不看播放面板开没开），所以第一首永远显示暂无歌词，切下一首才正常。现在面板一建好就主动补一次：手上有现成的歌词直接贴，没有就补加载一次，不用切歌也不用重新联网。顺手修掉一个隐患：中途切歌时上一首的加载结果会把新歌的歌词覆盖掉。",
-    "apkName": "C5XLauncher-v5.10.19-universal.apk"
+    "sha256": "313b9722a41bf864336d64acd33183e35ab7acb7ede298b25f4b09672f0c775f",
+    "note": "修「点语音助手闪一下、有时候要连点好几下才进聆听」。两个原因：一是点下去先把立绘切成聆听，紧接着会话线程第一条状态是「连接中…」，而旧逻辑只有「以听开头」才算聆听，立刻把立绘按回常态，看起来就是闪一下；现在连接中、连服务器、就绪、想呢都算正在准备听，聆听态保持住。二是每次点击都要先发一次 OTA 请求拿 token（连 10 秒读 15 秒超时），这段一到四秒的空窗里再点一下，旧逻辑把它当成「说完了」直接把刚起来的会话掐掉；现在空窗期再点只提示还在连、不会掐断，并且 token 和服务器地址缓存 15 分钟，第二次点基本秒进。另外上一轮录音线程还没退干净时，会自己在 0.7 秒后接一次，不用手点第二遍。连接异常会把缓存作废，下次重新取。",
+    "apkName": "C5XLauncher-v5.10.20-universal.apk"
   }
 }
