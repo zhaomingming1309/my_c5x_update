@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 247,
-    "name": "5.10.20",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.20-universal.apk",
+    "vc": 248,
+    "name": "5.10.21",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.21-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.20-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.20-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.20-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.21-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.21-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.21-universal.apk"
     ],
-    "size": 2865393,
-    "sha256": "313b9722a41bf864336d64acd33183e35ab7acb7ede298b25f4b09672f0c775f",
-    "note": "修「点语音助手闪一下、有时候要连点好几下才进聆听」。两个原因：一是点下去先把立绘切成聆听，紧接着会话线程第一条状态是「连接中…」，而旧逻辑只有「以听开头」才算聆听，立刻把立绘按回常态，看起来就是闪一下；现在连接中、连服务器、就绪、想呢都算正在准备听，聆听态保持住。二是每次点击都要先发一次 OTA 请求拿 token（连 10 秒读 15 秒超时），这段一到四秒的空窗里再点一下，旧逻辑把它当成「说完了」直接把刚起来的会话掐掉；现在空窗期再点只提示还在连、不会掐断，并且 token 和服务器地址缓存 15 分钟，第二次点基本秒进。另外上一轮录音线程还没退干净时，会自己在 0.7 秒后接一次，不用手点第二遍。连接异常会把缓存作废，下次重新取。",
-    "apkName": "C5XLauncher-v5.10.20-universal.apk"
+    "size": 2869489,
+    "sha256": "ca2c08f4c39b540f5d1e9d0486ca82bc0b0835e876caa065504fa09bde5e3485",
+    "note": "红绿灯探针加了「发到手机」。点一下车机会开个网页，手机连同一 WiFi 打开就能看全文，长按复制或者下载 txt，不用对着车机屏抄。发之前先把报文按类别分开收：以前只留最近 8 条混在一起，而心跳三百毫秒一条，几秒钟就把红绿灯那个包挤没了，发出去全是心跳等于没用；现在红绿灯包单独留 14 条、心跳只留 2 条当样本。探针页也多了一行「心跳 N 个 / 红绿灯 M 个」，有红绿灯包就优先摊在屏幕上。如果一条红绿灯包都没有，报告里会直接写清楚是哪种没有：心跳在涨说明链路是通的、只是手机端没有红绿灯数据可发；连心跳都没有就是手机根本没在往车机发。",
+    "apkName": "C5XLauncher-v5.10.21-universal.apk"
   }
 }
