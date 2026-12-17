@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 259,
-    "name": "5.10.32",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.32-universal.apk",
+    "vc": 260,
+    "name": "5.10.33",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.33-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.32-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.32-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.32-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.33-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.33-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.33-universal.apk"
     ],
     "size": 3128232,
-    "sha256": "d9e6a3967a250f401058c2dd6e1ea70d025557550153f778c545c857ebd3bbda",
-    "note": "上一版有个误导：一秒一条的 light 空包（只有 lastReqTime 和 status，没有 crossTlis）也被算进「红绿灯 N 个」里，看着像在正常收数据，其实一个路口都没给。这版把它单独数出来，面板和导出文本都会显示「空包 N 个」，并直说空包意味着还没进路口。另外修了「发到手机」那份文本的模板——它没跟上 v5.10.31 的改动，还在报旧口径的「认不出」，也不会列出浮窗包和解析结果；现在浮窗包单独成段，light 包后面跟着解析摘要。顺带把浮窗包为什么不来的机制查清了：手机端只在浮窗真的刷新过一次之后才把视图注册进来，之后靠心跳线程反复抓取，所以没进过路口、浮窗没刷新过，就一个浮窗包也不会有。这一版仍然只做诊断，副屏不画车道也不播电子眼。",
-    "apkName": "C5XLauncher-v5.10.32-universal.apk"
+    "sha256": "e655afbf6d359f19f96e6862f68185b32acf808f87ed522921bffa689a8788bd",
+    "note": "方控接管修正：以前按方向盘语音键只会调一次 hideVR，但那一刻原车语音正处在「唤醒录音 → 识别框弹出」的过程中，界面是在我们收到状态之后才画出来的，所以那一下基本落空，屏幕上还是原车语音。这版把压制改成三次连按（当下、220ms、600ms），并且补上了 stopSrView——hideVR 收的是 VR 会话界面，讯飞的识别框是另一个 View，只调 hideVR 必然剩半边。900ms 后如果原车还在跑，就 stopVR 把整个会话停掉；这一步才是让麦克风松手的关键，只收界面不停会话，原车照样拿着麦。同时轮询从 300ms 加快到 150ms，自己开麦延后 260ms 等原车让出。诊断页「方控监听」下面新增一行「压制」，会显示①到⑤每一步的返回值和当时的三状态，按一下就能看出卡在哪一步。",
+    "apkName": "C5XLauncher-v5.10.33-universal.apk"
   }
 }
