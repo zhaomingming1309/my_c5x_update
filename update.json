@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 253,
-    "name": "5.10.26",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.26-universal.apk",
+    "vc": 254,
+    "name": "5.10.27",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.27-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.26-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.26-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.26-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.27-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.27-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.27-universal.apk"
     ],
-    "size": 2873585,
-    "sha256": "43bbe54044f63ae4f9d4e58507b95fc29e083255d381078730fd4fccfd8a0365",
-    "note": "副屏的版式返工，动的是画出来才对得起眼睛的那几处。① 三盏灯原来裸着铺开、又被居中到更高的容器里，绿灯会掉到「前方 xx 米」那一行旁边，看着是三颗散点不是一根灯柱 —— 现在装进一个竖胶囊外壳，就是一根真的信号灯柱。② 「秒」原来 bottomMargin 0.026H，吊在数字中间偏上的位置发飘，改成跟数字底边对齐、间距收窄。③ 最小宽 0.46H 比内容宽出去 90px，加上灯柱和数字贴左，右侧空一大块，现在 0.36H 且整组居中。④ 熄灭的灯从 0x2A 提到 0x3A，之前压在深底上变成红棕/土黄，认不出哪盏是红灯。⑤ 右边距改按屏宽算，0.03H 在 1920 宽的屏上只有 21px，贴着边。",
-    "apkName": "C5XLauncher-v5.10.26-universal.apk"
+    "size": 2877681,
+    "sha256": "d6484f852c80c733557b9cf7cb6555ef48c23cbbe3c8621c0d34e780a93b9f1a",
+    "note": "灯柱换成方向箭头。之前三盏一律是圆点，红绿灯本身不告诉你它管哪条车道，得靠右上角那两个字。现在按 flowDir 画：直行↑、左转←、右转→、掉头走 U 形、方向未知退回圆灯。报文里直行红、左转绿这种组合，箭头形状一出来就知道这盏是给你的还是给左转道的。熄灭的灯同时从 0x3A 提到 0x46，箭头比圆点面积小，同透明度下压得更没影。",
+    "apkName": "C5XLauncher-v5.10.27-universal.apk"
   }
 }
