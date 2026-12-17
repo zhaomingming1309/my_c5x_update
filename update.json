@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 256,
-    "name": "5.10.29",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.29-universal.apk",
+    "vc": 257,
+    "name": "5.10.30",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.30-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.29-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.29-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.29-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.30-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.30-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.30-universal.apk"
     ],
-    "size": 2877681,
-    "sha256": "59121807175d075a7aa3c99931f284eabd6a74d296bab40d355f3a7092ddf2d3",
-    "note": "无灯不显示。报文里 curState=0 的相位以前会画成一个灰圆配一个灰「0」，白占一块地方；现在这类相位直接跳过，不占位置也不留灰壳。如果这个路口所有相位都是无灯，整条横杠不出现，桌面上什么都不多。条宽本来就跟着相位数量走：一个方向 508px、两个方向 792px、三个方向 1075px，右边缘钉死不动，宽度全往左长，所以组数变了右上是稳的，不会整个条左右横移。",
-    "apkName": "C5XLauncher-v5.10.29-universal.apk"
+    "size": 3124136,
+    "sha256": "a522f75bab856bd7c0afd13fe2928426faedfcb670b18f1c0a666f5c7876af23",
+    "note": "副屏跟着车机日夜走：夜里纯黑底浅色读秒，白天纯白底深色读秒加深色距离字，对齐手机端那套明暗两版浮窗。加了播报：声音是手机端「红绿灯领航」包里那套原声（噔噔、请起步、左转请起步、噔噔请起步、路口绿灯可过、请减速等灯），不是合成机器音。播报时把正在放的音乐压到设置里那个百分比，报完自动还原。触发规则按报文自判：红或黄变绿、且距离 260 米以上报「路口绿灯可过」，否则按方向报起步提醒；变红且 260 米内报减速提醒，超过 90 米报「请减速等灯」，否则「噔噔」，每段红灯只提醒一次。原版这个时机是服务端算的、车机收不到，所以只能自判，实车效果未必和手机端一字不差。右转、掉头箭头保留。设置页加了「红绿灯播报」开关和「试听播报」，方便不上车先验声音。",
+    "apkName": "C5XLauncher-v5.10.30-universal.apk"
   }
 }
