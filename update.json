@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 267,
-    "name": "5.10.40",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.40-universal.apk",
+    "vc": 268,
+    "name": "5.10.41",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.41-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.40-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.40-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.40-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.41-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.41-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.41-universal.apk"
     ],
     "size": 3132328,
-    "sha256": "5f2ac8ec9b227d94aa0151f6fd9235eec9fe86fb6a641347b8119a34c71d11d1",
-    "note": "红绿灯探针页加胶囊预览。手机上 2003/2002 两种悬浮窗类型被系统硬禁，「能不能挂上窗口」和「胶囊画得对不对」是两件事，这次只解决后者。预览用真窗口同一份建造代码和同一份渲染代码造一条出来，直接摆进探针面板：宽度、比例、读秒位数、日夜配色，不用挂窗口就能看。标题那行写实时尺寸（如 1075x191）和当前点亮几盏，没灯时明说「此刻无灯，真窗口会收起」，点一下能收起腾地方给报文。另外悬浮窗失败时 2003 和 2002 两条异常都留下，以前只记最后一条，车机走的那条每次都被覆盖掉。",
-    "apkName": "C5XLauncher-v5.10.40-universal.apk"
+    "sha256": "3d54b6d42ca49db80309cf4dc15b968a52ade233b9b24084895dc6d767f03290",
+    "note": "找到副屏一直不显示的真正原因：窗口其实早就挂上了，但宽度只在建窗口那一刻量过一次——那会儿一个灯组都还没显示、距离也是空的，量出来只有 296，窗口就永远 296 宽，实际 890 宽的内容被裁成一条，屏幕上看就是什么都没有。现在每次数据变了重新量，宽度真的变了才去改窗口，再夹回屏内。预览标题上的尺寸也改成当场的真实值，不再是建面板那一刻的。",
+    "apkName": "C5XLauncher-v5.10.41-universal.apk"
   }
 }
