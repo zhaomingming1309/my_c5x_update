@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 264,
-    "name": "5.10.37",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.37-universal.apk",
+    "vc": 265,
+    "name": "5.10.38",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.38-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.37-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.37-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.37-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.38-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.38-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.38-universal.apk"
     ],
     "size": 3132328,
-    "sha256": "451c91fafa1b9abac41280bbce547659828a635f2638b767880a2db4a9ce99e8",
-    "note": "壁纸墙不再套第二层 ScrollView。之前内外两层同向，4.4 上外层先抢走滑动，内层永远滚不动，看起来就是只显示第一屏、新加的挤到下面不见了；现在直接铺进面板自己的滚动区，并打开了竖向滑条。红绿灯提示从诊断挪到外观，三档改成进子菜单直接选，当前那档前面打勾，不用再点着转圈。",
-    "apkName": "C5XLauncher-v5.10.37-universal.apk"
+    "sha256": "be9c8662339f03ae3cc3c7a2b58f2eaf15352adc7181f33e9ebae01e4d43a61f",
+    "note": "只为借原车语音唤醒做取证，接管逻辑本身没动。① 原车 IVRListener 的回调改成全量留最近 12 条，并按方法名计次——以前只留最后一条，主回调一来就把带识别结果的那条盖掉，等于把唯一的证据丢了；参数也做了截断和数组展开，识别文本能直接看到。② 每次触发记下当时 wake/vr/sp 三个状态位，分不清是嘴叫起来的还是按方控叫起来的，看这一行就能判。③ 补一个真缺口：压掉原车会话但这一下没接管小智时，现在会把唤醒还回去，否则叫醒过一次就再也叫不醒。",
+    "apkName": "C5XLauncher-v5.10.38-universal.apk"
   }
 }
