@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 262,
-    "name": "5.10.35",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.35-universal.apk",
+    "vc": 263,
+    "name": "5.10.36",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.36-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.35-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.35-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.35-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.36-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.36-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.36-universal.apk"
     ],
-    "size": 3128232,
-    "sha256": "67d26631a5e6bbd46e4c0d8121f57ffcbb251f3e9d2d1fe5a8dfbc6da37fc11b",
-    "note": "红绿灯副屏改成系统悬浮窗，导航盖住桌面时也浮在最上面。之前它是桌面根布局里的一个子 View，导航一全屏它就还在但根本不在屏幕上，这是导航时看不见的唯一原因。拖动改成改窗口坐标、双指缩放改成窗口尺寸跟着走（只缩放不改窗口会被裁掉，只改窗口不缩放右边会空一截），位置另存一套绝对坐标键，旧键不再混用。打开设置面板时自动收起，免得压住面板。",
-    "apkName": "C5XLauncher-v5.10.35-universal.apk"
+    "size": 3132328,
+    "sha256": "0c1d2c0c8148668ce48f50787c68a948df57e45b571a4b13ed686eecf498e2b3",
+    "note": "拖动和缩放手感照立绘那套重写：判定阈值固定 8px（原来按屏高算比例），拖动每一帧都夹边界、拖到头就顶住（原来是松手才弹回），缩放锚定两指中点、中点下的像素不动（原来锚左上角，放大时内容往右下跑）。双指时只做缩放不做平移，进入和退出双指都把单指基准重挂一次，不跳。",
+    "apkName": "C5XLauncher-v5.10.36-universal.apk"
   }
 }
