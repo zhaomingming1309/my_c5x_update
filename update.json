@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 261,
-    "name": "5.10.34",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.34-universal.apk",
+    "vc": 262,
+    "name": "5.10.35",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.35-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.34-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.34-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.34-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.35-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.35-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.35-universal.apk"
     ],
     "size": 3128232,
-    "sha256": "57a0d569a61c740a174d1aafa4a9d2a26fcdf315e9cec0da31814eb481257c44",
-    "note": "照第三方复核报告改了三处能静态闭环的真问题。① 播报不再寄生在副屏上：以前 onLight 挂在绘制流程末尾，HUD 一关就不判、onPause 摘了 tick 导航盖屏就断；现在 tick 只管算该不该说话，画不画另管，桌面进后台播报继续，关副屏也不影响播报。② 压音量改成谁压的谁还：播报前先看原车导航是不是已经压着，是的话只是借用，播完不替它还——以前无条件还原，导航还在说话音乐先被抬回原音量。静音状态不再被压，也不会把 0 抬成 1。③ 播报播放器改异步准备并补 release，以前同步 prepare 卡在主线程、每播一次漏一个 MediaPlayer。",
-    "apkName": "C5XLauncher-v5.10.34-universal.apk"
+    "sha256": "67d26631a5e6bbd46e4c0d8121f57ffcbb251f3e9d2d1fe5a8dfbc6da37fc11b",
+    "note": "红绿灯副屏改成系统悬浮窗，导航盖住桌面时也浮在最上面。之前它是桌面根布局里的一个子 View，导航一全屏它就还在但根本不在屏幕上，这是导航时看不见的唯一原因。拖动改成改窗口坐标、双指缩放改成窗口尺寸跟着走（只缩放不改窗口会被裁掉，只改窗口不缩放右边会空一截），位置另存一套绝对坐标键，旧键不再混用。打开设置面板时自动收起，免得压住面板。",
+    "apkName": "C5XLauncher-v5.10.35-universal.apk"
   }
 }
