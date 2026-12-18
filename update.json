@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 260,
-    "name": "5.10.33",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.33-universal.apk",
+    "vc": 261,
+    "name": "5.10.34",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.34-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.33-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.33-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.33-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.34-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.34-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.34-universal.apk"
     ],
     "size": 3128232,
-    "sha256": "e655afbf6d359f19f96e6862f68185b32acf808f87ed522921bffa689a8788bd",
-    "note": "方控接管修正：以前按方向盘语音键只会调一次 hideVR，但那一刻原车语音正处在「唤醒录音 → 识别框弹出」的过程中，界面是在我们收到状态之后才画出来的，所以那一下基本落空，屏幕上还是原车语音。这版把压制改成三次连按（当下、220ms、600ms），并且补上了 stopSrView——hideVR 收的是 VR 会话界面，讯飞的识别框是另一个 View，只调 hideVR 必然剩半边。900ms 后如果原车还在跑，就 stopVR 把整个会话停掉；这一步才是让麦克风松手的关键，只收界面不停会话，原车照样拿着麦。同时轮询从 300ms 加快到 150ms，自己开麦延后 260ms 等原车让出。诊断页「方控监听」下面新增一行「压制」，会显示①到⑤每一步的返回值和当时的三状态，按一下就能看出卡在哪一步。",
-    "apkName": "C5XLauncher-v5.10.33-universal.apk"
+    "sha256": "57a0d569a61c740a174d1aafa4a9d2a26fcdf315e9cec0da31814eb481257c44",
+    "note": "照第三方复核报告改了三处能静态闭环的真问题。① 播报不再寄生在副屏上：以前 onLight 挂在绘制流程末尾，HUD 一关就不判、onPause 摘了 tick 导航盖屏就断；现在 tick 只管算该不该说话，画不画另管，桌面进后台播报继续，关副屏也不影响播报。② 压音量改成谁压的谁还：播报前先看原车导航是不是已经压着，是的话只是借用，播完不替它还——以前无条件还原，导航还在说话音乐先被抬回原音量。静音状态不再被压，也不会把 0 抬成 1。③ 播报播放器改异步准备并补 release，以前同步 prepare 卡在主线程、每播一次漏一个 MediaPlayer。",
+    "apkName": "C5XLauncher-v5.10.34-universal.apk"
   }
 }
