@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 268,
-    "name": "5.10.41",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.41-universal.apk",
+    "vc": 270,
+    "name": "5.10.43",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.43-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.41-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.41-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.41-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.43-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.43-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.43-universal.apk"
     ],
     "size": 3132328,
-    "sha256": "3d54b6d42ca49db80309cf4dc15b968a52ade233b9b24084895dc6d767f03290",
-    "note": "找到副屏一直不显示的真正原因：窗口其实早就挂上了，但宽度只在建窗口那一刻量过一次——那会儿一个灯组都还没显示、距离也是空的，量出来只有 296，窗口就永远 296 宽，实际 890 宽的内容被裁成一条，屏幕上看就是什么都没有。现在每次数据变了重新量，宽度真的变了才去改窗口，再夹回屏内。预览标题上的尺寸也改成当场的真实值，不再是建面板那一刻的。",
-    "apkName": "C5XLauncher-v5.10.41-universal.apk"
+    "sha256": "3bba68f272e0f543d7670a62e966e95f65b457f6596b482cb1c404bbfa63b432",
+    "note": "副屏不显示的两个真原因一起修。① 空壳窗口：胶囊那一条在建造时被设成隐藏，挂进窗口以后再没人叫醒它——窗口挂上了、位置对了、尺寸对了，里面是空的，七个版本全白等。现在显隐只由外层壳管，条永远可见，状态行也会明确写「条被藏」。② 手机能用了：Android 8 起系统硬禁 2003/2002，之前手机上必然被拒。现在按系统版本分流——8.0 以上走 2038 并要「显示在其他应用上层」授权，点「副屏强开」会直接把授权页拉起来；从授权页回来自动重建窗口。4.4 车机继续走 2003，一个字没变。",
+    "apkName": "C5XLauncher-v5.10.43-universal.apk"
   }
 }
