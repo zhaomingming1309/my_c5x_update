@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 266,
-    "name": "5.10.39",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.39-universal.apk",
+    "vc": 267,
+    "name": "5.10.40",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.40-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.39-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.39-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.39-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.40-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.40-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.40-universal.apk"
     ],
     "size": 3132328,
-    "sha256": "cd0a9accb4c60f040738eee18c98e76b5db33ec8612798d7d8668d0a77603b2d",
-    "note": "红绿灯探针页修两处。① 报文一多就把卡片撑得比屏幕还高，「清空 / 发到手机 / 关闭」被推到屏幕外面，看起来就是没有关闭按钮——现在正文进自己的滚动区、带滑条，按钮钉死在底部，卡片高度固定 0.88 屏。② 顶部加一行副屏状态，直接写开还是关、关的原因、窗口挂没挂上、挂上是什么尺寸和坐标、有没有被收起；旁边一个「副屏强开」按钮，一键跳到强制开。以前这三种情况在车上看都一模一样（都是什么都没有），没法判断。另外悬浮窗建失败不再静默返回：尺寸量不出、addView 被拒都会留下原因并显示在这行上。",
-    "apkName": "C5XLauncher-v5.10.39-universal.apk"
+    "sha256": "5f2ac8ec9b227d94aa0151f6fd9235eec9fe86fb6a641347b8119a34c71d11d1",
+    "note": "红绿灯探针页加胶囊预览。手机上 2003/2002 两种悬浮窗类型被系统硬禁，「能不能挂上窗口」和「胶囊画得对不对」是两件事，这次只解决后者。预览用真窗口同一份建造代码和同一份渲染代码造一条出来，直接摆进探针面板：宽度、比例、读秒位数、日夜配色，不用挂窗口就能看。标题那行写实时尺寸（如 1075x191）和当前点亮几盏，没灯时明说「此刻无灯，真窗口会收起」，点一下能收起腾地方给报文。另外悬浮窗失败时 2003 和 2002 两条异常都留下，以前只记最后一条，车机走的那条每次都被覆盖掉。",
+    "apkName": "C5XLauncher-v5.10.40-universal.apk"
   }
 }
