@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 271,
-    "name": "5.10.44",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.44-universal.apk",
+    "vc": 272,
+    "name": "5.10.45",
+    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.45-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.44-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.44-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.44-universal.apk"
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.45-universal.apk",
+      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.45-universal.apk",
+      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.45-universal.apk"
     ],
     "size": 3136424,
-    "sha256": "9aa5c2cc522c1bba122fc672dfb29fd67a747e6ceb1b4b4f27246bc14c847e63",
-    "note": "副屏能画出来之后又冒出一个新毛病：读秒从 26 倒数到 9 时字少一位、整条跟着缩，窗口宽度又跟着改，屏幕上看就是「数字在晃、胶囊一直在变大变小」。现在读秒和距离的宽度都钉死了（一位数也占两位的位，300 和 299 不再差像素），改窗口也加了 2 像素容差，不到 2 像素不动窗口。探针预览从居中改左对齐，宽度变化只往右长，不会左右摇。",
-    "apkName": "C5XLauncher-v5.10.44-universal.apk"
+    "sha256": "e1a046e517e044078536a897215808e23e98c7e467daeb5f8f2175168c4ad328",
+    "note": "方控这条路查清了：方向盘语音键根本不进 Android（探针里按键累计 0、四个语音 action 全无人响应、默认辅助 null），是主机 MCU 直连原车语音服务拉起来的，我们接不到按键，只能事后压。这一版就把「压」做到最快：轮询 150ms 改 80ms，抓到的第一下先调 stopIflytekTts 把原车那句「我在／请说」掐掉（以前从来没掐过嘴），如果它还停在唤醒录音阶段就顺手把录音停掉，界面根本来不及画；收界面的动作从 3 段加到 5 段（0／80／200／420／700ms），停会话从 900ms 提前到 940 里的判断、实际压完 700ms 就接，开麦从 260ms 提前到 200ms。另外加了 1.5 秒闸门，防止掐掉录音后原车立刻重开、两边抢麦抖。语音唤醒词这条不再提，设置里那项改名成「小智（按一下方向盘键就说）」。还有：切进聆听态会先应一声，你好、嗨、哈喽、听着呢、请说、请吩咐、我在、你说里随机，早上 6 点到 11 点有较大概率说「早上好」，同一个词不会连着说两遍。",
+    "apkName": "C5XLauncher-v5.10.45-universal.apk"
   }
 }
