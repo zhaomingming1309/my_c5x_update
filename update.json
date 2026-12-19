@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 272,
-    "name": "5.10.45",
-    "url": "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.45-universal.apk",
+    "vc": 273,
+    "name": "5.10.46",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk",
     "urls": [
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.45-universal.apk",
-      "https://github.com/zhaomingming1309/my_c5x_update/raw/main/C5XLauncher-v5.10.45-universal.apk",
-      "https://cdn.jsdelivr.net/gh/zhaomingming1309/my_c5x_update@main/C5XLauncher-v5.10.45-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk"
     ],
     "size": 3136424,
-    "sha256": "e1a046e517e044078536a897215808e23e98c7e467daeb5f8f2175168c4ad328",
-    "note": "方控这条路查清了：方向盘语音键根本不进 Android（探针里按键累计 0、四个语音 action 全无人响应、默认辅助 null），是主机 MCU 直连原车语音服务拉起来的，我们接不到按键，只能事后压。这一版就把「压」做到最快：轮询 150ms 改 80ms，抓到的第一下先调 stopIflytekTts 把原车那句「我在／请说」掐掉（以前从来没掐过嘴），如果它还停在唤醒录音阶段就顺手把录音停掉，界面根本来不及画；收界面的动作从 3 段加到 5 段（0／80／200／420／700ms），停会话从 900ms 提前到 940 里的判断、实际压完 700ms 就接，开麦从 260ms 提前到 200ms。另外加了 1.5 秒闸门，防止掐掉录音后原车立刻重开、两边抢麦抖。语音唤醒词这条不再提，设置里那项改名成「小智（按一下方向盘键就说）」。还有：切进聆听态会先应一声，你好、嗨、哈喽、听着呢、请说、请吩咐、我在、你说里随机，早上 6 点到 11 点有较大概率说「早上好」，同一个词不会连着说两遍。",
-    "apkName": "C5XLauncher-v5.10.45-universal.apk"
+    "sha256": "f8025eb9474f2cf1c68edd6368b5fa7714835e731f809e99d8f4320834785a87",
+    "note": "先说这版要解决的事：5.10.45 装不上不是网络差，是下载器自己的两个毛病叠在一起。一、上次装 5.10.44 时它记下了 44 的 raw 直链当「最好走的那条路」，这次要下 5.10.45，第一位还是 44 的地址，它当然能 200，于是把 44 整个下回来——两个包大小恰好都是 3136424，大小检查也过，最后卡在 sha256 不对；再点一次重试，还是同一条道、同一个包，永远装不上。现在这条记忆必须对上这一版的文件名才会用。二、raw.githubusercontent.com 在国内不是不通，是通但只有 2KB/s，一直有数据、永远不超时，3MB 要下 25 分钟，中途还会被改包。现在加了速度看门狗，8 秒内跑不到 40KB/s 就主动换下一条。三、每条通道下完就地验一次，不合格立刻换下一条重下，不再整轮白跑。四、raw 直链不再被记成「上次成功」，也不会再被排到最前面。本机实测四条路：gh-proxy.com 131KB/s 可用，raw 37KB/s，jsdelivr 和 ghproxy.net 都连不上，所以清单里的地址也换成 gh-proxy 了。",
+    "apkName": "C5XLauncher-v5.10.46-universal.apk"
   }
 }
