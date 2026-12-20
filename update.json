@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 274,
-    "name": "5.10.47",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk",
+    "vc": 275,
+    "name": "5.10.48",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk"
     ],
-    "size": 3140588,
-    "sha256": "55a2f8a9a91635acff674c76164ca505e306b535687e700d143fd05a52308438",
-    "note": "两件事。一、读秒数字换成原版那套字体：从手机端红绿灯领航的 APK 里取出的 assets/font.ttf，字族名 Yourname D7 General Half，只含 ASCII、数字天生窄半个字身——手机上那种细杆、窄高、1 是一根竖条、7 是斜杠的读秒，就是它，不是系统粗体。原版浮窗 1057x219 里读秒字面高 76px，占胶囊高 40%；按这个比例把字号从 0.138H 补到 0.161H，屏幕上大小不变、字形对上。限速圈里的 5 和 km/h 故意没有跟着换，原版那两个是粗笔画，换成 D7 反而变细。二、修读秒有时候快有时候慢：以前每收到一包就按这一包的 curEndTime 减 ts 重新起算，而服务端那个差值不是每包正好少 1000ms（实测出现过 15.2/14.0/13.4 这种），所以 ceil 出来的秒数会一下跳两秒、甚至回跳一秒。现在同一个路口周期内只按本机时钟单调递减，新包只用来纠偏：差 0.35 秒以内当噪声不理，服务端说还剩更多一律不理（防回跳），说更少了一次最多扣 0.9 秒，差过 2.6 秒才认为是掉包或换了周期、直接对齐。",
-    "apkName": "C5XLauncher-v5.10.47-universal.apk"
+    "size": 3187569,
+    "sha256": "6bcda77e9e2a69d736a203247c4c2465e81e49cd6fe36c74d0d52b1946a664d2",
+    "note": "车道导向放到红绿灯正下方了。胶囊从一行变两行：上面还是原来那套（限速圈、距离、每个方向一盏灯加同色读秒，一个像素没动），下面多一行车道，水平居中，最多六条。图标是原版那 23 张 icon_lane_*（168x168 纯白带透明通道，从红绿灯领航的 APK 里取出，assets/lane），白天染成墨色、夜间染成白色，跟胶囊里别的元素一套。数据只认 render 报文（flyver 4.3-viewreader）里的 lanes —— 它给的直接是 icon_lane_straight_left 这种资源名，查表就有，不用猜整数码；报文停了 6 秒就整行收起，免得开过路口还挂着上一条路口的道。没有车道数据时这一行完全不存在，胶囊跟以前一模一样高。light 报文里的 guidelane 是整数码，跟 23 张图的对应关系没有实证，先没接，探针里仍会打印道[1 2 2 3]方便核对。",
+    "apkName": "C5XLauncher-v5.10.48-universal.apk"
   }
 }
