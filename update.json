@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 273,
-    "name": "5.10.46",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk",
+    "vc": 274,
+    "name": "5.10.47",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.46-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.47-universal.apk"
     ],
-    "size": 3136424,
-    "sha256": "f8025eb9474f2cf1c68edd6368b5fa7714835e731f809e99d8f4320834785a87",
-    "note": "先说这版要解决的事：5.10.45 装不上不是网络差，是下载器自己的两个毛病叠在一起。一、上次装 5.10.44 时它记下了 44 的 raw 直链当「最好走的那条路」，这次要下 5.10.45，第一位还是 44 的地址，它当然能 200，于是把 44 整个下回来——两个包大小恰好都是 3136424，大小检查也过，最后卡在 sha256 不对；再点一次重试，还是同一条道、同一个包，永远装不上。现在这条记忆必须对上这一版的文件名才会用。二、raw.githubusercontent.com 在国内不是不通，是通但只有 2KB/s，一直有数据、永远不超时，3MB 要下 25 分钟，中途还会被改包。现在加了速度看门狗，8 秒内跑不到 40KB/s 就主动换下一条。三、每条通道下完就地验一次，不合格立刻换下一条重下，不再整轮白跑。四、raw 直链不再被记成「上次成功」，也不会再被排到最前面。本机实测四条路：gh-proxy.com 131KB/s 可用，raw 37KB/s，jsdelivr 和 ghproxy.net 都连不上，所以清单里的地址也换成 gh-proxy 了。",
-    "apkName": "C5XLauncher-v5.10.46-universal.apk"
+    "size": 3140588,
+    "sha256": "55a2f8a9a91635acff674c76164ca505e306b535687e700d143fd05a52308438",
+    "note": "两件事。一、读秒数字换成原版那套字体：从手机端红绿灯领航的 APK 里取出的 assets/font.ttf，字族名 Yourname D7 General Half，只含 ASCII、数字天生窄半个字身——手机上那种细杆、窄高、1 是一根竖条、7 是斜杠的读秒，就是它，不是系统粗体。原版浮窗 1057x219 里读秒字面高 76px，占胶囊高 40%；按这个比例把字号从 0.138H 补到 0.161H，屏幕上大小不变、字形对上。限速圈里的 5 和 km/h 故意没有跟着换，原版那两个是粗笔画，换成 D7 反而变细。二、修读秒有时候快有时候慢：以前每收到一包就按这一包的 curEndTime 减 ts 重新起算，而服务端那个差值不是每包正好少 1000ms（实测出现过 15.2/14.0/13.4 这种），所以 ceil 出来的秒数会一下跳两秒、甚至回跳一秒。现在同一个路口周期内只按本机时钟单调递减，新包只用来纠偏：差 0.35 秒以内当噪声不理，服务端说还剩更多一律不理（防回跳），说更少了一次最多扣 0.9 秒，差过 2.6 秒才认为是掉包或换了周期、直接对齐。",
+    "apkName": "C5XLauncher-v5.10.47-universal.apk"
   }
 }
