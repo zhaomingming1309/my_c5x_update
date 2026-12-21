@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 275,
-    "name": "5.10.48",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk",
+    "vc": 276,
+    "name": "5.10.49",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.48-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk"
     ],
     "size": 3187569,
-    "sha256": "6bcda77e9e2a69d736a203247c4c2465e81e49cd6fe36c74d0d52b1946a664d2",
-    "note": "车道导向放到红绿灯正下方了。胶囊从一行变两行：上面还是原来那套（限速圈、距离、每个方向一盏灯加同色读秒，一个像素没动），下面多一行车道，水平居中，最多六条。图标是原版那 23 张 icon_lane_*（168x168 纯白带透明通道，从红绿灯领航的 APK 里取出，assets/lane），白天染成墨色、夜间染成白色，跟胶囊里别的元素一套。数据只认 render 报文（flyver 4.3-viewreader）里的 lanes —— 它给的直接是 icon_lane_straight_left 这种资源名，查表就有，不用猜整数码；报文停了 6 秒就整行收起，免得开过路口还挂着上一条路口的道。没有车道数据时这一行完全不存在，胶囊跟以前一模一样高。light 报文里的 guidelane 是整数码，跟 23 张图的对应关系没有实证，先没接，探针里仍会打印道[1 2 2 3]方便核对。",
-    "apkName": "C5XLauncher-v5.10.48-universal.apk"
+    "sha256": "add133dcb162eebe335e1ad7144acd3d16c24ec19e108b8de0368b56e95fe73a",
+    "note": "六项一起改。播放器那块 340×340 的渐变占位封面不挂了，左半边空出来给歌名歌词；歌词锚点不再「每包 pos 都重锚」，只在换歌、暂停、偏差超过 1.5 秒时对齐，小偏差一次只修四成——刚起播第一首不再被原车滞后的 position 拽回开头；语音助手说话时把通知流顶到量程的七成五以上（以前只顶到跟音乐齐平，车机上通知流量程小，听着就是声音小），并且不管选哪种音色、放歌时说话都先压音乐；唤醒不再念「你好/嗨/哈喽」，改成 140ms 的短「嘟」；红绿灯播报除了压媒体音量，还要一次 AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK，遵守焦点的原车媒体会自己让开；字体五条滑块一次性全部回 100%，之前拉到最左的缩放不再生效，滑块照旧能调。",
+    "apkName": "C5XLauncher-v5.10.49-universal.apk"
   }
 }
