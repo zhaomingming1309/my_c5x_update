@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 278,
-    "name": "5.10.51",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.51-universal.apk",
+    "vc": 279,
+    "name": "5.10.52",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.52-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.51-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.51-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.51-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.52-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.52-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.52-universal.apk"
     ],
-    "size": 3187569,
-    "sha256": "ef40ea9c2b5cd2b35a20ce4217f4daba6735a8af9c517d0d7b26f99b0f25757c",
-    "note": "语音助手下线。设置第一屏那项「语音助手」、「声音」里那项「语音助手播报」、诊断页的「语音探测」、老面板里的「语音探测」，全部撤掉；Dock 上的「助手」格也撤了，默认顺序里不再排。开机不再挂原车语音监听、不再常驻轮询方控键，方向盘的语音键原样交给原车 —— 两边同时盯同一个键是「一说话两个声音」的根。红绿灯播报压音乐重做了：这台车音量托在 MCU 上，setStreamVolume 经常写不进去，现在写完立刻回读，没到位就改用 adjustStreamVolume（跟方向盘音量键同一条路）一格一格拧下去，播完再按实际值拧回来；「压低到 N%」那个设置照旧生效，设成 0 也按 50% 兜底，不会把音乐整个静掉。",
-    "apkName": "C5XLauncher-v5.10.51-universal.apk"
+    "size": 3183473,
+    "sha256": "8bf6f1c78cb08b62e9087519b7783513ca9ff59df791da8e975614351b16e6c0",
+    "note": "语音助手彻底下线。桌面上那个立绘不再创建，连开机都不建；开麦入口（startXz）里面直接返回，谁都开不起来；本地回执不再借原车嗓子念；唤醒那声「嘟」也去掉了。所有占用原车语音的动作全部撤销：不再 attach 原车语音服务、不再 stopWake/restartWake、不再 hideVr/stopVr 去按它、不再拦方向盘语音键。原车语音从开机到关机完全归它自己，桌面这一侧一根手指都不碰。上一版已经撤掉的设置项（语音助手、语音助手播报、语音探测）和 Dock 上的「助手」格保持撤掉状态。红绿灯播报压音乐沿用上一版：写完回读、没到位改用 adjustStreamVolume 一格一格拧，播完按实际值拧回来。",
+    "apkName": "C5XLauncher-v5.10.52-universal.apk"
   }
 }
