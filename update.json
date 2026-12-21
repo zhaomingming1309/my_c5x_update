@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 276,
-    "name": "5.10.49",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk",
+    "vc": 277,
+    "name": "5.10.50",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.50-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.49-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.50-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.50-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.50-universal.apk"
     ],
     "size": 3187569,
-    "sha256": "add133dcb162eebe335e1ad7144acd3d16c24ec19e108b8de0368b56e95fe73a",
-    "note": "六项一起改。播放器那块 340×340 的渐变占位封面不挂了，左半边空出来给歌名歌词；歌词锚点不再「每包 pos 都重锚」，只在换歌、暂停、偏差超过 1.5 秒时对齐，小偏差一次只修四成——刚起播第一首不再被原车滞后的 position 拽回开头；语音助手说话时把通知流顶到量程的七成五以上（以前只顶到跟音乐齐平，车机上通知流量程小，听着就是声音小），并且不管选哪种音色、放歌时说话都先压音乐；唤醒不再念「你好/嗨/哈喽」，改成 140ms 的短「嘟」；红绿灯播报除了压媒体音量，还要一次 AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK，遵守焦点的原车媒体会自己让开；字体五条滑块一次性全部回 100%，之前拉到最左的缩放不再生效，滑块照旧能调。",
-    "apkName": "C5XLauncher-v5.10.49-universal.apk"
+    "sha256": "4080baa43214fb178f9a8cdeff93ccd1c58354e7f19e1c51dc231f4cf2807ec2",
+    "note": "紧急回退版。5.10.49 把语音那条流的音量顶到量程七成五、又把「说话时压音乐」改成无条件执行，两处叠加：车机上原车语音也挂在通知流上，被一起放大，于是「一说话原车语音和咱们的助手一起开口」。现在撤回：通知流仍然只顶到跟音乐齐平；录音前压音乐仍然只在走小智音色时做；唤醒那声「嘟」从媒体流改到通知流（媒体流响一下会被系统当成有媒体在播，车机上容易把原车语音叫起来）；红绿灯播报不再申请音频焦点（一响就抢焦点，原车语音服务会跟着切一次）。封面撤掉、歌词锚点、字体回 100% 三项保留，跟语音无关没动。",
+    "apkName": "C5XLauncher-v5.10.50-universal.apk"
   }
 }
