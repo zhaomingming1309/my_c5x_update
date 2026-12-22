@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 280,
-    "name": "5.10.53",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.53-universal.apk",
+    "vc": 281,
+    "name": "5.10.54",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.54-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.53-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.53-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.53-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.54-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.54-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.54-universal.apk"
     ],
-    "size": 3171185,
-    "sha256": "fd2859d94b38c43951b313aedf2aec3a3bb723bdf940322ebcba21751080a5f5",
-    "note": "把语音助手的实现真正删掉了。VoiceHook（借原车讯飞、动态代理 IVRListener、拉原车服务、调它的 TTS、停它的唤醒）、XzVoice（录音 + WebSocket + Opus 编解码 + 回放）、VoiceProbe（试开五路麦克风、给原车语音挂代理）这三个类的代码整段清除，只保留同名空壳让老面板不报错：不再打开麦克风、不再连网、不再持有或修改任何原车语音状态，所有接口一律返回「未接入」。加上上一版撤掉的立绘、Dock 助手格、开麦入口、按键拦截，这一版起桌面进程里没有任何一行代码会碰原车语音。红绿灯播报压音乐沿用：写完回读实际值，没到位就改走 adjustStreamVolume 一格一格拧，播完按实际值拧回来。",
-    "apkName": "C5XLauncher-v5.10.53-universal.apk"
+    "size": 3167089,
+    "sha256": "82501c4a7a6187a987c9dde812f82553f30058cbdd5b8e91d48313e7ee8dfa6e",
+    "note": "两件事。一、小红的指令口彻底关掉：Manifest 里那个 exported=true 的 com.c5x.launcher.CMD 广播接收器已删除，VoiceBridge.java 整个文件删除，桌面 onCreate 不再 attach、onDestroy 不再 detach，handleVoiceCmd 与 runVoiceCmdTail 两个执行器从代码里删除（空调、换壁纸、点歌、打电话、导航、音量、开应用、切音源、换主题、改字号这十几类指令，以后没有任何一条能被执行）。二、CarLife 导航没声音：上一版为了让压音量真的压得动，在 NavDuck 里加了「写完回读，没到位就调 adjustStreamVolume 一格一格拧」，这条路在这台车机上会把 MCU 的主音量一起带下去，导航正在响的时候被一起压没。本版把它整个去掉，改成只写一次、回读一次：写得进去就压着，写不进去立刻把音量放回去、本次不压。底线是宁可压不上（等于原车原样），也绝不把车上的声音拧坏。诊断页仍显示 NavDuck 状态，可以看到本条是「压低中」还是「这台车压不动音量，本次不压」。",
+    "apkName": "C5XLauncher-v5.10.54-universal.apk"
   }
 }
