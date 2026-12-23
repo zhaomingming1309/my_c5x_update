@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 282,
-    "name": "5.10.55",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.55-universal.apk",
+    "vc": 283,
+    "name": "5.10.56",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.55-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.55-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.55-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk"
     ],
     "size": 3167089,
-    "sha256": "e7d7aec5042ecee8bd8a8c7e0f035403cb877565d73f7f55b3567f0143cca2fe",
-    "note": "这一版不改任何行为，只在「设置 → 诊断」里 NavDuck 那一行后面多打一行「音频体检」，用来定位 CarLife 导航没声音到底是哪一环：mode 当前是「正常 / 通话中 / 通信中」、音乐 / 导航通话 / 通知三条流的音量与最大值、扬声器开关、以及导航那一路此刻有没有在出声。全程只读，不写任何音量、不改任何模式。上一版已把小红的广播指令口彻底删除（Manifest 的 receiver、VoiceBridge 类、handleVoiceCmd 执行器），这一版保持该状态。",
-    "apkName": "C5XLauncher-v5.10.55-universal.apk"
+    "sha256": "49bff5651cfc98c492a95f7026ddb902a42189a807616dc3206ff3882003d509",
+    "note": "上一版的「音频体检」放错了地方（放进了经典主题那套老面板，正常主题的齿轮设置里看不到）。这一版挪进「齿轮 → 设置 → 诊断」分类，位置在「检查更新」下面一行，标题「音频体检」。点开是一个对话框，显示：mode 当前是正常还是通话中/通信中、音乐与导航通话与通知三路流各自的音量/最大值、扬声器开关、导航那一路此刻有没有在出声。全程只读，不写音量、不改模式、不申请焦点。用来看 CarLife 导航没声音时到底是「没进通话音频模式」「那一路被静音」还是「路由去了别处」。",
+    "apkName": "C5XLauncher-v5.10.56-universal.apk"
   }
 }
