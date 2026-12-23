@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 283,
-    "name": "5.10.56",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk",
+    "vc": 284,
+    "name": "5.10.57",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.56-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk"
     ],
-    "size": 3167089,
-    "sha256": "49bff5651cfc98c492a95f7026ddb902a42189a807616dc3206ff3882003d509",
-    "note": "上一版的「音频体检」放错了地方（放进了经典主题那套老面板，正常主题的齿轮设置里看不到）。这一版挪进「齿轮 → 设置 → 诊断」分类，位置在「检查更新」下面一行，标题「音频体检」。点开是一个对话框，显示：mode 当前是正常还是通话中/通信中、音乐与导航通话与通知三路流各自的音量/最大值、扬声器开关、导航那一路此刻有没有在出声。全程只读，不写音量、不改模式、不申请焦点。用来看 CarLife 导航没声音时到底是「没进通话音频模式」「那一路被静音」还是「路由去了别处」。",
-    "apkName": "C5XLauncher-v5.10.56-universal.apk"
+    "size": 3171185,
+    "sha256": "e9c7d959e0c7bbd97313b1b5d7da09215400d719346e2363a2ab08b177123bd1",
+    "note": "四件事。一、进 CarLife 自动切蓝牙音源：桌面退到后台（onStop）后 6 秒内盯一眼，进程名带 carlife 或 edog 且处于前台可见就确认是 CarLife，只要当前不在蓝牙模式、且 A2DP 已连着，就把音源切到蓝牙（不弹提示）。因为手机投屏的导航声音只有车机停在蓝牙音源上才放得出来。二、开机记忆：关闭/离开时把播放器面板是开是关记下来，下次上电照着复原；开机默认把音源落到 U 盘（等 1.8 秒等车机媒体接口就绪再发命令），上次面板开着就自动打开。三、设置里「主题」改成单击切换：点一下在「暗场 ⇄ 卡尔」之间直接换，当场重建 Dock、时钟、顶栏，设置面板不关、不再弹子菜单，行右边的字跟着变。四、悬浮领航缩放手感三处调整：指数 0.85 的阻尼映射替代原来 1:1 线性（不再一碰就飞）、窗体重排压到 16ms 最多一次（原来每帧都 updateViewLayout，这台车上会拖手）、修掉锚定公式把布局坐标当屏幕像素算的错（倍率不等于 1 时整块浮窗会往一侧漂）。",
+    "apkName": "C5XLauncher-v5.10.57-universal.apk"
   }
 }
