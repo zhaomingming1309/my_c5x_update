@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 284,
-    "name": "5.10.57",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk",
+    "vc": 285,
+    "name": "5.10.58",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.57-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk"
     ],
-    "size": 3171185,
-    "sha256": "e9c7d959e0c7bbd97313b1b5d7da09215400d719346e2363a2ab08b177123bd1",
-    "note": "四件事。一、进 CarLife 自动切蓝牙音源：桌面退到后台（onStop）后 6 秒内盯一眼，进程名带 carlife 或 edog 且处于前台可见就确认是 CarLife，只要当前不在蓝牙模式、且 A2DP 已连着，就把音源切到蓝牙（不弹提示）。因为手机投屏的导航声音只有车机停在蓝牙音源上才放得出来。二、开机记忆：关闭/离开时把播放器面板是开是关记下来，下次上电照着复原；开机默认把音源落到 U 盘（等 1.8 秒等车机媒体接口就绪再发命令），上次面板开着就自动打开。三、设置里「主题」改成单击切换：点一下在「暗场 ⇄ 卡尔」之间直接换，当场重建 Dock、时钟、顶栏，设置面板不关、不再弹子菜单，行右边的字跟着变。四、悬浮领航缩放手感三处调整：指数 0.85 的阻尼映射替代原来 1:1 线性（不再一碰就飞）、窗体重排压到 16ms 最多一次（原来每帧都 updateViewLayout，这台车上会拖手）、修掉锚定公式把布局坐标当屏幕像素算的错（倍率不等于 1 时整块浮窗会往一侧漂）。",
-    "apkName": "C5XLauncher-v5.10.57-universal.apk"
+    "size": 3179377,
+    "sha256": "2b2b04ff9783ee40d16652d6ef296ab1632d1e27de470b065138e8331ccda1bc",
+    "note": "播放器加全屏歌词 + 频谱，走原生 OpenGL ES 2.0（方案 2）。播放器右上角 × 左边多了一颗四角括号的小图标，只在控制区露出来的三秒里出现；点它进全屏，画面换成「深蓝底 + 五条斜谱线 + 沿谱线往右上流动的发光音符」，当前这句歌词压在谱线下方那一条带上，整行跟着谱线一起倾斜、跟着音符一起滚，唱到哪个字哪个字淡进来；点画面任意处退出。全部渲染交给 GPU（一个着色程序 + 七张贴图，24fps），CPU 只负责音符的位置和歌词分句，所以 1920×720 满屏铺底也不掉帧。频谱来源是用 Visualizer(0) 读全局混音：读得到就是真频谱，音符的亮度和大小跟着对应频段起伏；读不到（蓝牙 A2DP 或原车媒体被硬件直通）就退回一道很慢的呼吸，不假装跟拍。进去时才开 Visualizer、退出就释放，不在后台常驻。",
+    "apkName": "C5XLauncher-v5.10.58-universal.apk"
   }
 }
