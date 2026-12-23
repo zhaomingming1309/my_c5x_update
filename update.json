@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 286,
-    "name": "5.10.59",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk",
+    "vc": 287,
+    "name": "5.10.60",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk"
     ],
-    "size": 3179377,
-    "sha256": "ea48c82a730e8c78c38ecf00b29035af80cd12764ca93b0041c08df3ba72271e",
-    "note": "全屏歌词+频谱按原版逐项对齐（对照抖音《We Never》悦动频谱逐帧取色量的）。这一版改的是骨架：① 谱线从「几乎看不见」提到看得清——暖米色五条、中间那条更亮，线长铺满整屏；② 新增第二组更陡的冷白细线，跟主谱交叉成 X 形网格，这是原版画面骨架的另一半；③ 补上原版最标志的那条青色圆点链，等距小点串成一条旋律路径，中间亮两端隐、跟着音乐极缓右移；④ 音符改成实心低饱和的钢蓝（原版里绝大多数音符都是这个状态，之前是满屏高饱和色块），只有约一成被点亮成紫/青/金并带一圈收紧的光晕，符头加了左上角高光；⑤ 音符尺寸按原版比例订正为 1.6–2 个谱距高、符干基本垂直于谱线（之前歪得太多），数量提到 26–46 颗；⑥ 歌名提到屏高 13% 的大字，副标题字号同步放大；⑦ 背景气氛光改成左下冷蓝、右下暖褐，浓度减半。真频谱仍走 Visualizer(0)，读不到同上退回慢呼吸。",
-    "apkName": "C5XLauncher-v5.10.59-universal.apk"
+    "size": 3183473,
+    "sha256": "78e5f9e065057c0fee80f725d649eee53ae8d51808e24b1b1bc79cb00b84e6c2",
+    "note": "全屏频谱按原版机制重做：改成「光点扫过点亮音符」。① 光点做成蝌蚪形——亮白脑袋拖一条往回收的尾巴（单张贴图按谱线角度旋转绘制，头永远朝行进方向，尾巴自然落在身后），头部光晕随节拍鼓动；② 两颗蝌蚪沿谱线往右上跑，速度快慢跟音量走，跑到哪一带那一段的青色圆点链就跟着亮；③ 音符不再自己亮，改成「光点位置 + 该列频段」两个条件同时满足才点亮：光点压过来时那一列里响得越狠的音符越亮，走过去后一秒内慢慢暗回去；点亮时颜色从钢蓝连续过渡到紫/青/金，不是蹦一下变色；④ 音符分布改成铺满整个可见谱面（原来只从左边冒）；⑤ 拖尾收紧到头径 2 倍、头光晕和音符光晕各加亮一档。真频谱仍走 Visualizer(0)，读不到就退回按音量包络算。",
+    "apkName": "C5XLauncher-v5.10.60-universal.apk"
   }
 }
