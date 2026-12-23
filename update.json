@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 289,
-    "name": "5.10.62",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk",
+    "vc": 290,
+    "name": "5.10.63",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "6ac4990b50126bff04deed64755497fecdd0153b46dbc7681e7ce8147024367c",
-    "note": "全屏频谱底图改成跟着歌走（B 的字型 + A 的思路）：① 曲目有内嵌封面时，取封面糊成 48×48 小图交给 GL 双线性放大铺满整屏，压到 56% 暗度当氛围底，谱线/音符/蝌蚪/歌词全部照旧压在上面；② 拿不到封面（蓝牙、原车媒体、扒出来的文件没内嵌图）就退到深褐渐变，有封面是 A、没封面接近 B，不会碎在两档之间；③ 冷蓝气氛光压到最低、暖褐提亮一档并收小半径，跟深褐底子对得上。封面只在换曲时算一次，48×48 跑两遍方框模糊不到 1ms。",
-    "apkName": "C5XLauncher-v5.10.62-universal.apk"
+    "sha256": "67714ba0999e5a19332b3893b422130a6636dbccbace222ec2c4d231c7740272",
+    "note": "修红绿灯播报不压音量：这台车机的 STREAM_MUSIC 由 MCU 托着，v5.10.54 之后改成「直写一次 + 回读校验」，写不进去就回滚成「本次不压」，于是播报再也不降音。现在给自家播报加一条按键兜底：直写没吃进去时改用 adjustStreamVolume 一格一格往下拧（后台线程，110ms 一格，读两次不动就收手），拧完记录实际到位的音量；播报结束按原路拧回去，上限严格等于压之前的音量，绝不越过。CarLife 导航正在说话（STREAM_VOICE_CALL 在响 / NAVI 会话中）时一律不拧键，保留 v5.10.54 那条保护，导航声音不会被带走。诊断页新增：压低中走的是「直写」还是「按键」、当前压低比例、以及实际压到几格。",
+    "apkName": "C5XLauncher-v5.10.63-universal.apk"
   }
 }
