@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 287,
-    "name": "5.10.60",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk",
+    "vc": 288,
+    "name": "5.10.61",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.60-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "78e5f9e065057c0fee80f725d649eee53ae8d51808e24b1b1bc79cb00b84e6c2",
-    "note": "全屏频谱按原版机制重做：改成「光点扫过点亮音符」。① 光点做成蝌蚪形——亮白脑袋拖一条往回收的尾巴（单张贴图按谱线角度旋转绘制，头永远朝行进方向，尾巴自然落在身后），头部光晕随节拍鼓动；② 两颗蝌蚪沿谱线往右上跑，速度快慢跟音量走，跑到哪一带那一段的青色圆点链就跟着亮；③ 音符不再自己亮，改成「光点位置 + 该列频段」两个条件同时满足才点亮：光点压过来时那一列里响得越狠的音符越亮，走过去后一秒内慢慢暗回去；点亮时颜色从钢蓝连续过渡到紫/青/金，不是蹦一下变色；④ 音符分布改成铺满整个可见谱面（原来只从左边冒）；⑤ 拖尾收紧到头径 2 倍、头光晕和音符光晕各加亮一档。真频谱仍走 Visualizer(0)，读不到就退回按音量包络算。",
-    "apkName": "C5XLauncher-v5.10.60-universal.apk"
+    "sha256": "975d571efa628482dc94810024de82dcf85444b42009abdf9d7f69376169a6dc",
+    "note": "全屏频谱底图改成跟着歌走：① 有内嵌封面时，取封面糊成 48×48 的小图再交给 GL 双线性放大铺满整屏，压到暗处当氛围底，谱线/音符/蝌蚪全部还在上面，等于「照片铺满」那一档；② 拿不到封面（蓝牙、原车媒体、无损扒出来的没图）就退到深褐渐变，不出现一半有图一半空的分裂状态；③ 冷蓝气氛光压到最低，暖褐那团提亮一档，跟深褐底子对得上。换曲才重算一次封面，48×48 上跑两遍方框模糊不到 1ms，i.MX6 不掉帧。",
+    "apkName": "C5XLauncher-v5.10.61-universal.apk"
   }
 }
