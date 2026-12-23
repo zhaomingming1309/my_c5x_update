@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 288,
-    "name": "5.10.61",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk",
+    "vc": 289,
+    "name": "5.10.62",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.61-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.62-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "975d571efa628482dc94810024de82dcf85444b42009abdf9d7f69376169a6dc",
-    "note": "全屏频谱底图改成跟着歌走：① 有内嵌封面时，取封面糊成 48×48 的小图再交给 GL 双线性放大铺满整屏，压到暗处当氛围底，谱线/音符/蝌蚪全部还在上面，等于「照片铺满」那一档；② 拿不到封面（蓝牙、原车媒体、无损扒出来的没图）就退到深褐渐变，不出现一半有图一半空的分裂状态；③ 冷蓝气氛光压到最低，暖褐那团提亮一档，跟深褐底子对得上。换曲才重算一次封面，48×48 上跑两遍方框模糊不到 1ms，i.MX6 不掉帧。",
-    "apkName": "C5XLauncher-v5.10.61-universal.apk"
+    "sha256": "6ac4990b50126bff04deed64755497fecdd0153b46dbc7681e7ce8147024367c",
+    "note": "全屏频谱底图改成跟着歌走（B 的字型 + A 的思路）：① 曲目有内嵌封面时，取封面糊成 48×48 小图交给 GL 双线性放大铺满整屏，压到 56% 暗度当氛围底，谱线/音符/蝌蚪/歌词全部照旧压在上面；② 拿不到封面（蓝牙、原车媒体、扒出来的文件没内嵌图）就退到深褐渐变，有封面是 A、没封面接近 B，不会碎在两档之间；③ 冷蓝气氛光压到最低、暖褐提亮一档并收小半径，跟深褐底子对得上。封面只在换曲时算一次，48×48 跑两遍方框模糊不到 1ms。",
+    "apkName": "C5XLauncher-v5.10.62-universal.apk"
   }
 }
