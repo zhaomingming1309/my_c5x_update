@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 285,
-    "name": "5.10.58",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk",
+    "vc": 286,
+    "name": "5.10.59",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.58-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.59-universal.apk"
     ],
     "size": 3179377,
-    "sha256": "2b2b04ff9783ee40d16652d6ef296ab1632d1e27de470b065138e8331ccda1bc",
-    "note": "播放器加全屏歌词 + 频谱，走原生 OpenGL ES 2.0（方案 2）。播放器右上角 × 左边多了一颗四角括号的小图标，只在控制区露出来的三秒里出现；点它进全屏，画面换成「深蓝底 + 五条斜谱线 + 沿谱线往右上流动的发光音符」，当前这句歌词压在谱线下方那一条带上，整行跟着谱线一起倾斜、跟着音符一起滚，唱到哪个字哪个字淡进来；点画面任意处退出。全部渲染交给 GPU（一个着色程序 + 七张贴图，24fps），CPU 只负责音符的位置和歌词分句，所以 1920×720 满屏铺底也不掉帧。频谱来源是用 Visualizer(0) 读全局混音：读得到就是真频谱，音符的亮度和大小跟着对应频段起伏；读不到（蓝牙 A2DP 或原车媒体被硬件直通）就退回一道很慢的呼吸，不假装跟拍。进去时才开 Visualizer、退出就释放，不在后台常驻。",
-    "apkName": "C5XLauncher-v5.10.58-universal.apk"
+    "sha256": "ea48c82a730e8c78c38ecf00b29035af80cd12764ca93b0041c08df3ba72271e",
+    "note": "全屏歌词+频谱按原版逐项对齐（对照抖音《We Never》悦动频谱逐帧取色量的）。这一版改的是骨架：① 谱线从「几乎看不见」提到看得清——暖米色五条、中间那条更亮，线长铺满整屏；② 新增第二组更陡的冷白细线，跟主谱交叉成 X 形网格，这是原版画面骨架的另一半；③ 补上原版最标志的那条青色圆点链，等距小点串成一条旋律路径，中间亮两端隐、跟着音乐极缓右移；④ 音符改成实心低饱和的钢蓝（原版里绝大多数音符都是这个状态，之前是满屏高饱和色块），只有约一成被点亮成紫/青/金并带一圈收紧的光晕，符头加了左上角高光；⑤ 音符尺寸按原版比例订正为 1.6–2 个谱距高、符干基本垂直于谱线（之前歪得太多），数量提到 26–46 颗；⑥ 歌名提到屏高 13% 的大字，副标题字号同步放大；⑦ 背景气氛光改成左下冷蓝、右下暖褐，浓度减半。真频谱仍走 Visualizer(0)，读不到同上退回慢呼吸。",
+    "apkName": "C5XLauncher-v5.10.59-universal.apk"
   }
 }
