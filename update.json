@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 291,
-    "name": "5.10.64",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk",
+    "vc": 292,
+    "name": "5.10.65",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "ec1b29cf956520ea558eaa06dc681ea27eb76caa52271e6141cce965a1cc358d",
-    "note": "全屏页去掉音乐频谱：五线谱、音符、蝌蚪光点、圆点链、频谱读数全部撤掉（Visualizer 也不再开，省 i.MX6 的 CPU）。全屏改成纯歌词墙——横排三行：上一句压暗在上、当前句屏高 52% 处逐字淡入上浮、下一句压暗在下；歌名与副标题位置不变，底部保留进度条。底图仍按「有内嵌封面用模糊封面压暗、拿不到走深褐渐变」分流。歌词贴图只在换句时重画一次。",
-    "apkName": "C5XLauncher-v5.10.64-universal.apk"
+    "sha256": "82631d3f929031af7e98138295b24dc451f5edc7640ea9e0a59efaf2e2efb6a7",
+    "note": "歌词墙重做：三行改五行（当前句上下各两句），当前句字号从屏高 7% 提到 13.5%（约 97px，老版当前句的近两倍、上下句的三倍），上下句 7%。每行改成整块贴图绘制、文字在贴图里居中且两侧留足一个字身的空白，彻底解决末字被贴图边缘切掉的问题；长句超宽时整行等比缩字，不再裁字。当前句整行淡入并轻微上移，上下句按远近分四档明暗。底图分流（模糊封面压暗 / 深褐渐变）与歌名、进度条不变。",
+    "apkName": "C5XLauncher-v5.10.65-universal.apk"
   }
 }
