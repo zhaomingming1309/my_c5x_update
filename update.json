@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 292,
-    "name": "5.10.65",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk",
+    "vc": 293,
+    "name": "5.10.66",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.66-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.65-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.66-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.66-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.66-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "82631d3f929031af7e98138295b24dc451f5edc7640ea9e0a59efaf2e2efb6a7",
-    "note": "歌词墙重做：三行改五行（当前句上下各两句），当前句字号从屏高 7% 提到 13.5%（约 97px，老版当前句的近两倍、上下句的三倍），上下句 7%。每行改成整块贴图绘制、文字在贴图里居中且两侧留足一个字身的空白，彻底解决末字被贴图边缘切掉的问题；长句超宽时整行等比缩字，不再裁字。当前句整行淡入并轻微上移，上下句按远近分四档明暗。底图分流（模糊封面压暗 / 深褐渐变）与歌名、进度条不变。",
-    "apkName": "C5XLauncher-v5.10.65-universal.apk"
+    "sha256": "f38bc64da09d797d9415027a65466d3638dfcfc212e6e818cf56b1cc7b34a1fb",
+    "note": "歌词墙整体上移：当前句从屏高 62% 提到 57%（约 410px，比上一版高 36px），行距 14%，五行分别落在 29% / 43% / 57% / 71% / 85%，上两句不再贴到歌名副标题上，下两句也不至于沉到进度条边。其余不变：当前句 13.5% 屏高大字、上下句 7%，整块贴图绘制不裁字，长句超宽整行等比缩字，底图按模糊封面 / 深褐渐变分流。",
+    "apkName": "C5XLauncher-v5.10.66-universal.apk"
   }
 }
