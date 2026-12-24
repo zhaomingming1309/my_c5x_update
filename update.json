@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 290,
-    "name": "5.10.63",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk",
+    "vc": 291,
+    "name": "5.10.64",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.63-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.64-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "67714ba0999e5a19332b3893b422130a6636dbccbace222ec2c4d231c7740272",
-    "note": "修红绿灯播报不压音量：这台车机的 STREAM_MUSIC 由 MCU 托着，v5.10.54 之后改成「直写一次 + 回读校验」，写不进去就回滚成「本次不压」，于是播报再也不降音。现在给自家播报加一条按键兜底：直写没吃进去时改用 adjustStreamVolume 一格一格往下拧（后台线程，110ms 一格，读两次不动就收手），拧完记录实际到位的音量；播报结束按原路拧回去，上限严格等于压之前的音量，绝不越过。CarLife 导航正在说话（STREAM_VOICE_CALL 在响 / NAVI 会话中）时一律不拧键，保留 v5.10.54 那条保护，导航声音不会被带走。诊断页新增：压低中走的是「直写」还是「按键」、当前压低比例、以及实际压到几格。",
-    "apkName": "C5XLauncher-v5.10.63-universal.apk"
+    "sha256": "ec1b29cf956520ea558eaa06dc681ea27eb76caa52271e6141cce965a1cc358d",
+    "note": "全屏页去掉音乐频谱：五线谱、音符、蝌蚪光点、圆点链、频谱读数全部撤掉（Visualizer 也不再开，省 i-PX6 的 CPU）。全屏改成纯歌词墙——横排三行：上一句压暗在上、当前句屏高 52% 处逐字淡入上浮、下一句压暗在下；歌名与副标题位置不变，底部保留进度条。底图仍按「有内嵌封面用模糊封面压暗、拿不到走深褐渐变」分流。歌词贴图只在换句时重画一次。",
+    "apkName": "C5XLauncher-v5.10.64-universal.apk"
   }
 }
