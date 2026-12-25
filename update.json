@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 295,
-    "name": "5.10.68",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk",
+    "vc": 296,
+    "name": "5.10.69",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "1af9d51077d64043045e993f77e3ccc15df5163d768f9bf6bd3d4c2ecd1898a8",
-    "note": "修两处：① 字号没归到 100% —— 那段一次性迁移原来放在 applyFonts() 里，而 applyFonts 只有去动字号设置才会被调用，从不进设置的用户永远等不到它，Dock 和歌词就一直停在老档位；现在挪到 onCreate、建界面之前执行一次，空调/Dock/时钟/菜单/歌词五个字号都从 100% 起建。② 点「音乐」打不开面板，弹 Cannot add a null child view to a ViewGroup —— 上一版把上一曲/下一曲的歌名撤掉时，neighborBlock 返回的那一行忘了赋值，row 是 null，addView 直接抛异常，整块面板建不出来；现在把 row 补上，切歌箭头和横拖调进度恢复。其余与 vc294 相同。",
-    "apkName": "C5XLauncher-v5.10.68-universal.apk"
+    "sha256": "f8bf46ca554149e87b691367666a01faf57da6b716d7d18ca54533e29e692b16",
+    "note": "面板手势再收一次：横拖调进度整条撤掉，拖不再跳进度、也不再弹快进/快退提示；控件收起后中间那块空白只把两侧箭头撑开，不接手势。留下的只剩轻点空白亮出控制区、双击空白进歌词墙。含上一版两处修复：五个字号在启动时一次归到 100%（Dock/歌词不再停在老档位）、点「音乐」不再弹 Cannot add a null child view（上一曲/下一曲那一行已补上）。",
+    "apkName": "C5XLauncher-v5.10.69-universal.apk"
   }
 }
