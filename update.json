@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 294,
-    "name": "5.10.67",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.67-universal.apk",
+    "vc": 295,
+    "name": "5.10.68",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.67-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.67-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.67-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.68-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "233108addbf4137c22b1ee349b327d23ee527097bde6127ccd191a3f23f9c6b1",
-    "note": "歌词墙：歌名/副标题撤掉只留歌词，当前句提到屏高 38.2%，行距 12%（五行落 14.2/26.2/38.2/50.2/62.2%），底图不再读专辑封面，固定深褐渐变。播放器面板：进度条整根去掉只留时间读数，手势合并为一处（横拖调进度、轻点亮控制区、双击进歌词墙），上一曲/下一曲只留箭头不再显示相邻歌名。设置：诊断页撤掉音频体检、安装器自检、红绿灯探针、空调读接口、崩溃日志五条；外观里的五个字号一次归到 100%（100% 即这一版字号，观感不变）。",
-    "apkName": "C5XLauncher-v5.10.67-universal.apk"
+    "sha256": "1af9d51077d64043045e993f77e3ccc15df5163d768f9bf6bd3d4c2ecd1898a8",
+    "note": "修两处：① 字号没归到 100% —— 那段一次性迁移原来放在 applyFonts() 里，而 applyFonts 只有去动字号设置才会被调用，从不进设置的用户永远等不到它，Dock 和歌词就一直停在老档位；现在挪到 onCreate、建界面之前执行一次，空调/Dock/时钟/菜单/歌词五个字号都从 100% 起建。② 点「音乐」打不开面板，弹 Cannot add a null child view to a ViewGroup —— 上一版把上一曲/下一曲的歌名撤掉时，neighborBlock 返回的那一行忘了赋值，row 是 null，addView 直接抛异常，整块面板建不出来；现在把 row 补上，切歌箭头和横拖调进度恢复。其余与 vc294 相同。",
+    "apkName": "C5XLauncher-v5.10.68-universal.apk"
   }
 }
