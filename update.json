@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 296,
-    "name": "5.10.69",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk",
+    "vc": 297,
+    "name": "5.10.70",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.69-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "f8bf46ca554149e87b691367666a01faf57da6b716d7d18ca54533e29e692b16",
-    "note": "面板手势再收一次：横拖调进度整条撤掉，拖不再跳进度、也不再弹快进/快退提示；控件收起后中间那块空白只把两侧箭头撑开，不接手势。留下的只剩轻点空白亮出控制区、双击空白进歌词墙。含上一版两处修复：五个字号在启动时一次归到 100%（Dock/歌词不再停在老档位）、点「音乐」不再弹 Cannot add a null child view（上一曲/下一曲那一行已补上）。",
-    "apkName": "C5XLauncher-v5.10.69-universal.apk"
+    "sha256": "8a2ab718de51ae09d92910f7137634f69c134fede2ca74e63d5e0770927bdbbe",
+    "note": "播放器位置拖动找回来了：上一版把手势合并到面板上以后，面板自己的 onTouch 把事件全吃掉，桌面原来挂在 playerHost 上的长按拖动收不到事件，位置就拖不动了。现在按住面板任意空白处直接拖就能挪位置（超过两倍触摸阈值才判成拖动，不会误伤轻点），松手记位置、不跳进度也不弹快进提示。手势汇总：按住拖=挪位置，轻点=亮控制区，双击=进歌词墙。含 5.10.69 的两处修复（字号启动归 100%、点「音乐」不再弹 null child view）。",
+    "apkName": "C5XLauncher-v5.10.70-universal.apk"
   }
 }
