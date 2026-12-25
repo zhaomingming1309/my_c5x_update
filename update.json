@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 297,
-    "name": "5.10.70",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk",
+    "vc": 298,
+    "name": "5.10.71",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.70-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "8a2ab718de51ae09d92910f7137634f69c134fede2ca74e63d5e0770927bdbbe",
-    "note": "播放器位置拖动找回来了：上一版把手势合并到面板上以后，面板自己的 onTouch 把事件全吃掉，桌面原来挂在 playerHost 上的长按拖动收不到事件，位置就拖不动了。现在按住面板任意空白处直接拖就能挪位置（超过两倍触摸阈值才判成拖动，不会误伤轻点），松手记位置、不跳进度也不弹快进提示。手势汇总：按住拖=挪位置，轻点=亮控制区，双击=进歌词墙。含 5.10.69 的两处修复（字号启动归 100%、点「音乐」不再弹 null child view）。",
-    "apkName": "C5XLauncher-v5.10.70-universal.apk"
+    "sha256": "4acd09d9443719013a8a94e3acc5429db80c024d5fb2e407ce6cbcc1a5f91414",
+    "note": "歌词不同步修三处：① 进度基准以前只在 npPlaying 为真时才自己往前走，这台车问不到原车播放态时它一躺平，进度就永远停在 0，歌词一直从头念——现在只要面板认为在放就按锚点往前数。② 打开面板时立刻向原车要一次真实位置，歌放到中段才打开（或上电后接着上次进度放）不再从 0 起数。③ 换歌那 3 秒的抖动窗口只挡「同一首歌的不同写法」，真换曲立刻认，不再出现「按了下一首、歌词还挂在上一首」；原车/蓝牙两路换歌也按歌记歌词偏移了。原车报得出总时长时，进度行会显示 01:23 / 03:47。",
+    "apkName": "C5XLauncher-v5.10.71-universal.apk"
   }
 }
