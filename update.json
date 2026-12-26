@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 298,
-    "name": "5.10.71",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk",
+    "vc": 299,
+    "name": "5.10.72",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.71-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk"
     ],
     "size": 3183473,
-    "sha256": "4acd09d9443719013a8a94e3acc5429db80c024d5fb2e407ce6cbcc1a5f91414",
-    "note": "歌词不同步修三处：① 进度基准以前只在 npPlaying 为真时才自己往前走，这台车问不到原车播放态时它一躺平，进度就永远停在 0，歌词一直从头念——现在只要面板认为在放就按锚点往前数。② 打开面板时立刻向原车要一次真实位置，歌放到中段才打开（或上电后接着上次进度放）不再从 0 起数。③ 换歌那 3 秒的抖动窗口只挡「同一首歌的不同写法」，真换曲立刻认，不再出现「按了下一首、歌词还挂在上一首」；原车/蓝牙两路换歌也按歌记歌词偏移了。原车报得出总时长时，进度行会显示 01:23 / 03:47。",
-    "apkName": "C5XLauncher-v5.10.71-universal.apk"
+    "sha256": "b56a856815acfa8f07b8ba2aa482aa22156802c0e52db9994602a1d06e99fb76",
+    "note": "音源切换改成「真切换」：以前判断切源成没成用的是 AudioManager.isMusicActive()，U 盘还在放它照样返回 true，所以第一步命令刚发出去就被判成功，后面几级兜底和重试根本不跑——表现就是图标换成了蓝牙、声音还是 U 盘，得再点两次才真切过去。现在只认能分清是谁在放的证据（音频焦点号 / BtMusic.isActive / a2dp 元数据），一次不成就整组重试：先让当前那一路 pause、再点名蓝牙 play、再退 BtMusic.play、再走 launchByFocus、最后 IMusicManager；切源全程挪到后台线程，不会卡界面。没验到切成功就不改图标，胶囊下一拍按真实证据自己回位。进 CarLife 自动切蓝牙失败时会自己补切两次。",
+    "apkName": "C5XLauncher-v5.10.72-universal.apk"
   }
 }
