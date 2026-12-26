@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 299,
-    "name": "5.10.72",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk",
+    "vc": 300,
+    "name": "5.10.73",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.72-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk"
     ],
-    "size": 3183473,
-    "sha256": "151288dfbcb6f8c3dbff5dfd38455a935227cb9bf8d1fe82916b7b5392b66a96",
-    "note": "音源切换改成「真切换」：以前判断切源成没成用的是 AudioManager.isMusicActive()，U 盘还在放它照样返回 true，所以第一步命令刚发出去就被判成功，后面几级兜底和重试根本不跑——表现就是图标换成了蓝牙、声音还是 U 盘，得再点两次才真切过去。现在只认能分清是谁在放的证据（音频焦点号 / BtMusic.isActive / a2dp 元数据），一次不成就整组重试：先让当前那一路 pause、再点名蓝牙 play、再退 BtMusic.play、再走 launchByFocus、最后 IMusicManager；切源全程挪到后台线程，不会卡界面。没验到切成功就不改图标，胶囊下一拍按真实证据自己回位。进 CarLife 自动切蓝牙失败时会自己补切两次。",
-    "apkName": "C5XLauncher-v5.10.72-universal.apk"
+    "size": 3187569,
+    "sha256": "4d7b7e0d289f3842101b08fd64d4faad52aae0ed25380e0befa17303b2495749",
+    "note": "副屏（红绿灯领航浮窗）改挂应用级 WindowManager，和常驻空调条同一种挂法——以前用的是桌面页自己的 WindowManager，窗口跟着桌面页走，被 CarLife 这类全屏投屏顶下去之后就浮不出来了。另外 CarLife 在前台时把窗口层级从 2003 抬到 2010（不行退 2006/2003），回到桌面自动落回 2003。顺带加了「设置-诊断-航盛接口体检」只读探针：打印 android.media.hsae.MediaRemoteController 的方法表和现场值、试开一次蓝牙 SPP 服务通道、ping 一批 anwsdk 类名，结果可一键复制。",
+    "apkName": "C5XLauncher-v5.10.73-universal.apk"
   }
 }
