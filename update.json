@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 301,
-    "name": "5.10.74",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk",
+    "vc": 302,
+    "name": "5.10.75",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk"
     ],
-    "size": 3191665,
-    "sha256": "f854e6b65a9f828339006708f16e0057d7231c0b133935bc3fabb61c7595ce7d",
-    "note": "切音源改用原车亲口报的音频焦点当判据：体检确认这台车有 android.media.hsae.MediaRemoteController.getAudioFocus()（实车读到 3=U 盘），现在每次切源前后都直接读这个号，5 才算切到蓝牙；并把原车那套带音源位参数的 play(int[])/pause(int[])/extend(Intent,int[]) 放在阶梯最前面，先让 U 盘松手再点名蓝牙放，后面才退到 Cmd/launchByFocus/IMusicManager。胶囊那个蓝牙图标也改成跟焦点走，不再拿元数据猜（那正是“图标变了、声音没变”的由来）。歌词：换歌后立刻跟原车要一次真实位置并补问三次（开机续播接着上次进度、按下一首时原车可能先推上一首的尾巴，都靠这一步纠正）；原车报的位置比总时长还长就当无效，不再拿来钉基准。诊断页新增“音源切换实测”，一条一条路子跑过去、每跑一条读一次焦点，直接把哪条路真管用测出来。",
-    "apkName": "C5XLauncher-v5.10.74-universal.apk"
+    "size": 3195761,
+    "sha256": "337ebce1d9d30276e5619e7322add028ebbd24218bc70a5b60bba330b6836e6f",
+    "note": "按实测定序改切音源：诊断页实测结果是原车 play(5)/pause+play/extend/Cmd play(5) 全都 6→6，只有 MediaHmi.launchByFocus(5) 真把焦点挪到 5、IMusicManager 能保持。所以第一档改成 launchByFocus，成功立刻补一条蓝牙播放命令，一条就切完，不再先跑一两秒白工（切换变慢的原因）。切到蓝牙后面板串台也修了：MetaBridge 是全车共用的，之前蓝牙这一路照搬它的歌名和歌词，U 盘还在放时面板就顶着 U 盘的歌和 U 盘的歌词；现在只认 a2dp/蓝牙来源的元数据。歌词对不上：新增直接跟原车同步读位置（MediaRemoteController.getPositionDuration），开机续播/刚换歌那一秒原车常常一条位置广播都不发，以前只能从 0 数，现在每拍直读一次、差 1.2 秒就对齐；总长也取直读的较大值，原车报的位置超过总长一律当无效。诊断页新增“播放进度体检”：把原车直读位置、广播位置、我们锚点、歌词时间轴四个数并排打出来。",
+    "apkName": "C5XLauncher-v5.10.75-universal.apk"
   }
 }
