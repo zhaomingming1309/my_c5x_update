@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 300,
-    "name": "5.10.73",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk",
+    "vc": 301,
+    "name": "5.10.74",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.73-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.74-universal.apk"
     ],
-    "size": 3187569,
-    "sha256": "4d7b7e0d289f3842101b08fd64d4faad52aae0ed25380e0befa17303b2495749",
-    "note": "副屏（红绿灯领航浮窗）改挂应用级 WindowManager，和常驻空调条同一种挂法——以前用的是桌面页自己的 WindowManager，窗口跟着桌面页走，被 CarLife 这类全屏投屏顶下去之后就浮不出来了。另外 CarLife 在前台时把窗口层级从 2003 抬到 2010（不行退 2006/2003），回到桌面自动落回 2003。顺带加了「设置-诊断-航盛接口体检」只读探针：打印 android.media.hsae.MediaRemoteController 的方法表和现场值、试开一次蓝牙 SPP 服务通道、ping 一批 anwsdk 类名，结果可一键复制。",
-    "apkName": "C5XLauncher-v5.10.73-universal.apk"
+    "size": 3191665,
+    "sha256": "f854e6b65a9f828339006708f16e0057d7231c0b133935bc3fabb61c7595ce7d",
+    "note": "切音源改用原车亲口报的音频焦点当判据：体检确认这台车有 android.media.hsae.MediaRemoteController.getAudioFocus()（实车读到 3=U 盘），现在每次切源前后都直接读这个号，5 才算切到蓝牙；并把原车那套带音源位参数的 play(int[])/pause(int[])/extend(Intent,int[]) 放在阶梯最前面，先让 U 盘松手再点名蓝牙放，后面才退到 Cmd/launchByFocus/IMusicManager。胶囊那个蓝牙图标也改成跟焦点走，不再拿元数据猜（那正是“图标变了、声音没变”的由来）。歌词：换歌后立刻跟原车要一次真实位置并补问三次（开机续播接着上次进度、按下一首时原车可能先推上一首的尾巴，都靠这一步纠正）；原车报的位置比总时长还长就当无效，不再拿来钉基准。诊断页新增“音源切换实测”，一条一条路子跑过去、每跑一条读一次焦点，直接把哪条路真管用测出来。",
+    "apkName": "C5XLauncher-v5.10.74-universal.apk"
   }
 }
