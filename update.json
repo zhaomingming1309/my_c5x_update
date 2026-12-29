@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "note": "这一版是把 jszm2026/jsplay-diplayforCitro-nC5X 的两条架构思路搬进来，专治「歌词跟进度不匹配」和「切到蓝牙后仍显示 U 盘歌词」。① 位置锚点分等级：以前每来一条位置就只是把毫秒数和一个时刻戳盖上去，原车每秒推一条的回调、广播里偶尔夹带的一条、我们主动问一次的直读，三种可信度完全不同的来源挤在同一个值上，读的人只能拿一个 2500ms 的门闩一刀切。现在每条写入都带等级（原车回调信 3 秒 / 广播夹带 3.5 秒 / 主动直读 1.2 秒），桌面问 positionFresh() 就按等级自己算过期；② 元数据不再到处猜：以前面板判断「这是蓝牙那一路还是 U 盘那一路」是在好几个地方各自 indexOf(\"a2dp\") 猜，猜错就是串台。现在判定收口到 MetaBridge 的 contentKind()，并按「换源即作废」处理——切到蓝牙时，上一路留下的歌名/总长/位置锚点整块清掉，等新那一路自己报，不会把 U 盘那首歌搬过去；③ 蓝牙还没报歌名时，面板上不再挂着上一路的 lrc（这是「切蓝牙后还是 U 盘歌词」漏的那一处：歌名清了，歌词缓存和 lyricPath 还赖着）；④ 诊断页「播放进度体检」②段多打五行：锚点等级、新鲜与否、内容属于哪一路，以及整块模型快照。",
-    "name": "5.10.79",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.79-universal.apk",
-    "sha256": "56fb19dc1f16475dce0e50fd51f7b4b86798fdd1491aa78c77d4b7de74b5f36d",
-    "size": 3208049,
-    "apkName": "C5XLauncher-v5.10.79-universal.apk",
-    "vc": 306,
+    "note": "诊断页合并成一张总表。以前排查歌词/音源要在这六页之间来回点：航盛接口体检、音源切换实测、播放进度体检、原车位置探针、进度回调探针、A2DP 直连探针——每页一个弹窗、各自复制一次，发回来还是六段。这一版合成一页「媒体诊断总表」：一进去就按章节顺序跑完，依次是 ①版本与音源现状 ②媒体桥 MetaBridge ③播放进度体检 ④原车位置探针 ⑤进度回调探针 ⑥A2DP 直连探针 ⑦航盛接口体检，每跑完一节就把整篇刷到屏幕上（不用等全部跑完），整篇是一份连续文本。页面顶上三个动作：重跑全部、音源切换实测、发送到手机——「音源切换实测」会真把焦点挪走，所以默认不跑，单独点才会追加成第 8 节。发送到手机沿用原来的局域网通道：车机起一个网页（8899 端口），给地址，手机连同一 WiFi 或车机热点打开就能看全文、长按复制、下载 txt；只有关闭、复制全部两个系统按钮，不占内容地方。",
+    "name": "5.10.80",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.80-universal.apk",
+    "sha256": "70e9b17895e2c874ace1e0b65ee8526fcbbce64c00c2d45c8800dfd0bf9abf6a",
+    "size": 3212145,
+    "apkName": "C5XLauncher-v5.10.80-universal.apk",
+    "vc": 307,
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.79-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.79-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.79-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.80-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.80-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.80-universal.apk"
     ]
   }
 }
