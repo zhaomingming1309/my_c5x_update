@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "note": "这一版治诊断表里看出来的两个真病因。① 位置分槽：U 盘每秒推一次 152 秒，蓝牙 A2DP_PLAYBACKPOS 也往同一路上报 Position=960ms，以前两个音源抢同一个锚点槽，前一秒被蓝牙的 9 秒改掉、下一秒又被 U 盘的回调盖回去，歌词就跟着来回跳。现在位置分成「本地槽 / 蓝牙槽」，按焦点来源落槽（焦点 5 落蓝牙槽，其余落本地槽），蓝牙上报的 Position 只进蓝牙槽，两槽互不覆盖，歌词只跟当前音源那一槽走。② 歌词文件名归一化：面板那首歌叫「半壶纱-刘珂矣-22847949-2000(1).flac」，按原名找「...-2000(1).lrc」必然找不到，在线搜索还把 22847949 这串数字当关键词。现在找同目录歌词先试同名，找不到就把同目录所有 .lrc 按归一化名字配（去扩展名、去括号内容、去尾部数字串，歌名与歌手两种顺序都比），在线搜索补上「歌手 歌名」「歌名 歌手」「只有歌名」三种问法，最多试 5 条。诊断总表「播放进度体检」第 ② 段新增「最近写入的槽」，并多打一行「位置锚点」两槽对照（本地槽/蓝牙槽各自的位置、时长、等级、新鲜、age），下次跑完发回来能直接看出是哪一路在盖。",
-    "name": "5.10.81",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.81-universal.apk",
-    "sha256": "2b3cd9bd1931bae56918e3b1c6cf970be53d9f8830f170180302145c59accc27",
+    "note": "这一版治两件事。① 连接 CarLife 后切不了音源：这条路的入口一直是 onStop 之后那个 6 秒进程探针，而探针里还挂着一道「BtLink.a2dpConnected() 才算数」的闸。实车诊断写着 BluetoothAdapter 为 null、a2dpState() 恒 0 —— 这台车没有标准蓝牙栈，那道闸永远关着，所以「进 CarLife 自动切蓝牙」从来没真跑过。现在闸去掉了，另外多接一条触发：CarLife 自己的 CONNECTED 广播（由 NavDuck 代收，桌面被 CarLife 盖住时也收得到）。切源成功与否仍按焦点号验，不靠 a2dp。② 有的歌词跟歌曲不对：以前在线搜是「搜到什么用什么」，只要返回非空 lrc 就贴上去并写进缓存，搜错一次就一辈子错。现在两道校验：搜索结果必须歌名互相包含、歌手沾边、时长差不超过 25 秒；拿到的词还要过曲长比对 —— 最后一句必须落在 [曲长/3, 曲长×1.2] 之间，不合格就判为另一首歌的词，不采用也不缓存。老缓存里不合格的会当场删掉重取。纯数字关键词（22847949 那种）不再发给搜索引擎。诊断总表第 ① 段新增「CarLife 切源记录」「最近一次切源结果」，第 ④ 段新增「曲长比对」「歌词来源」，下次跑完发回来就能看出是没触发、触发没切动、还是词配错。",
+    "name": "5.10.82",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.82-universal.apk",
+    "sha256": "ec1a4280a3671e45a9a0717ba444795494f684f0b71c274c2cdddabab9e0abf5",
     "size": 3216241,
-    "apkName": "C5XLauncher-v5.10.81-universal.apk",
-    "vc": 308,
+    "apkName": "C5XLauncher-v5.10.82-universal.apk",
+    "vc": 309,
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.81-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.81-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.81-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.82-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.82-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.82-universal.apk"
     ]
   }
 }
