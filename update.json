@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "sha256": "1af2b623fdc5e1f8b1a95eca5eb2d6dc878bd0ca1cf30f8b49b4a4499dda3c2f",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk",
-    "name": "5.10.77",
-    "apkName": "C5XLauncher-v5.10.77-universal.apk",
-    "size": 3203953,
-    "vc": 304,
+    "note": "切蓝牙音源这件事，换了一把更硬的刀。依据是 jszm2026/jsplay-diplayforCitro-nC5X 公开的接口：原车蓝牙服务 com.hsae.bluetoothservice 导出 com.hsae.bluetoothsdk.IBluetoothManager，事务码 19 = connectA2dp(地址)、23 = disConnectA2dp()。这批车没有标准蓝牙栈（BluetoothAdapter 常为 null），以前靠焦点和 IMusicManager 请求，路由没变就会出现「图标是蓝牙、声音还是 U 盘」。这一版：①新增 A2DP 直连，切蓝牙时前面几档都失败后，直接让原车蓝牙断开 A2DP 再连回来，逼它重新握手（HFP 不动，电话和语音不受影响）；②切 U 盘时对应地把 A2DP 断掉，逼它把声音让出来；③手机地址先从原车蓝牙栈的配对表（Anw SDK 事务码 16，认 iPhone／唯一一台）里取，取不到才退回标准 BluetoothAdapter；④诊断页新增「A2DP 直连探针」：binder 通不通、服务类名、描述符、配对表、上次记住的地址，一键复制；里面那个「测一次 A2DP 重连」是唯一动状态的按钮，会断一下蓝牙音乐再连回来。前两档（launchByFocus / IMusicManager）没失败时不会走到新路径，不会更慢。",
+    "name": "5.10.78",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.78-universal.apk",
+    "sha256": "c66146430c07d34676de75812f0891a7ac6c46dff3c238d5b92049585e8d1a29",
+    "size": 3208049,
+    "apkName": "C5XLauncher-v5.10.78-universal.apk",
+    "vc": 305,
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk"
-    ],
-    "note": "试验版，只为「让歌词跟上真实进度」这件事。\n前情：原车根本不发位置广播、直读也返回 null，歌词只能自数。反编译原厂桌面 com.hsae.d531mc.launcher 后找到根因——它是「继承 MediaRemoteController$OnMediaFocusCallback」拿 onPositionDuration(focus,位置,总长) 的，位置是**推**过来的；我们把回调用 Proxy 去造，而它是抽象类造不出来，所以一直收不到。\n这一版：①新增真继承的回调类，照着原厂桌面的 7 个焦点（5,3,15,7,2,1,11）注册，位置/总长由原车每秒推来，歌词直接跟真实进度；②修了旧回调里参数错一位的 bug（把焦点当成了位置）；③诊断页新增「进度回调探针」：框架回调类长什么样、注册成没成、回调来了多少次、最近一次位置与总长、蓝牙 A2DP 位置广播的原始 extras，一并可复制。若注册被系统权限拦下，这一页会直接写出异常文本。"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.78-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.78-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.78-universal.apk"
+    ]
   }
 }
