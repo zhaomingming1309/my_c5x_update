@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 303,
-    "name": "5.10.76",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk",
+    "sha256": "1af2b623fdc5e1f8b1a95eca5eb2d6dc878bd0ca1cf30f8b49b4a4499dda3c2f",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk",
+    "name": "5.10.77",
+    "apkName": "C5XLauncher-v5.10.77-universal.apk",
+    "size": 3203953,
+    "vc": 304,
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.77-universal.apk"
     ],
-    "size": 3199857,
-    "sha256": "e934b1eca195543afc3ede128b9dd14acdb197b9b86dcebf0c4615ef592f2f59",
-    "note": "歌词「跟进度不匹配」的现场查清了：体检显示这个音源下原车既不发位置广播（positionAge 从没报过、总长 0），直读 getPositionDuration() 也返回 null；而当时屏幕上那句是「录音/混音：杜一超」——那首歌的 LRC 开头 7 行是制作信息、全压在 0～1.25 秒，真正第一句歌词要到十几秒后，所以前 15 秒一直顶着字幕看着就像错位。这一版：①解析 LRC 时把「时间戳在开头 10 秒内且命中作词/作曲/编曲/录音/混音/母带…」这些制作信息行丢掉，不再当歌词显示；②位置直读加了三条重载轮试 + 先挂 OnAudioFocusCallBack 再读，失败原因写进「播放进度体检」；③新增诊断页「原车位置探针」，把读位置能想到的路子逐条试并打印真实异常，用来定位到底哪条能拿到位置。",
-    "apkName": "C5XLauncher-v5.10.76-universal.apk"
+    "note": "试验版，只为「让歌词跟上真实进度」这件事。\n前情：原车根本不发位置广播、直读也返回 null，歌词只能自数。反编译原厂桌面 com.hsae.d531mc.launcher 后找到根因——它是「继承 MediaRemoteController$OnMediaFocusCallback」拿 onPositionDuration(focus,位置,总长) 的，位置是**推**过来的；我们把回调用 Proxy 去造，而它是抽象类造不出来，所以一直收不到。\n这一版：①新增真继承的回调类，照着原厂桌面的 7 个焦点（5,3,15,7,2,1,11）注册，位置/总长由原车每秒推来，歌词直接跟真实进度；②修了旧回调里参数错一位的 bug（把焦点当成了位置）；③诊断页新增「进度回调探针」：框架回调类长什么样、注册成没成、回调来了多少次、最近一次位置与总长、蓝牙 A2DP 位置广播的原始 extras，一并可复制。若注册被系统权限拦下，这一页会直接写出异常文本。"
   }
 }
