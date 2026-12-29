@@ -1,16 +1,16 @@
 {
   "launcher": {
-    "vc": 302,
-    "name": "5.10.75",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk",
+    "vc": 303,
+    "name": "5.10.76",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk",
     "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.75-universal.apk"
+      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk",
+      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.76-universal.apk"
     ],
-    "size": 3195761,
-    "sha256": "337ebce1d9d30276e5619e7322add028ebbd24218bc70a5b60bba330b6836e6f",
-    "note": "按实测定序改切音源：诊断页实测结果是原车 play(5)/pause+play/extend/Cmd play(5) 全都 6→6，只有 MediaHmi.launchByFocus(5) 真把焦点挪到 5、IMusicManager 能保持。所以第一档改成 launchByFocus，成功立刻补一条蓝牙播放命令，一条就切完，不再先跑一两秒白工（切换变慢的原因）。切到蓝牙后面板串台也修了：MetaBridge 是全车共用的，之前蓝牙这一路照搬它的歌名和歌词，U 盘还在放时面板就顶着 U 盘的歌和 U 盘的歌词；现在只认 a2dp/蓝牙来源的元数据。歌词对不上：新增直接跟原车同步读位置（MediaRemoteController.getPositionDuration），开机续播/刚换歌那一秒原车常常一条位置广播都不发，以前只能从 0 数，现在每拍直读一次、差 1.2 秒就对齐；总长也取直读的较大值，原车报的位置超过总长一律当无效。诊断页新增“播放进度体检”：把原车直读位置、广播位置、我们锚点、歌词时间轴四个数并排打出来。",
-    "apkName": "C5XLauncher-v5.10.75-universal.apk"
+    "size": 3199857,
+    "sha256": "e934b1eca195543afc3ede128b9dd14acdb197b9b86dcebf0c4615ef592f2f59",
+    "note": "歌词「跟进度不匹配」的现场查清了：体检显示这个音源下原车既不发位置广播（positionAge 从没报过、总长 0），直读 getPositionDuration() 也返回 null；而当时屏幕上那句是「录音/混音：杜一超」——那首歌的 LRC 开头 7 行是制作信息、全压在 0～1.25 秒，真正第一句歌词要到十几秒后，所以前 15 秒一直顶着字幕看着就像错位。这一版：①解析 LRC 时把「时间戳在开头 10 秒内且命中作词/作曲/编曲/录音/混音/母带…」这些制作信息行丢掉，不再当歌词显示；②位置直读加了三条重载轮试 + 先挂 OnAudioFocusCallBack 再读，失败原因写进「播放进度体检」；③新增诊断页「原车位置探针」，把读位置能想到的路子逐条试并打印真实异常，用来定位到底哪条能拿到位置。",
+    "apkName": "C5XLauncher-v5.10.76-universal.apk"
   }
 }
