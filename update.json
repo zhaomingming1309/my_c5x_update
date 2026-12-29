@@ -1,16 +1,1 @@
-{
-  "launcher": {
-    "note": "这一版用你自己实测出来的答案改切源。你在诊断页点「音源切换实测」能切到蓝牙，说明那六条命令合起来是管用的 —— 问题出在真正的切源路径上：它每发一条只睡 450~800ms 就读一次焦点，没变成 5 就判失败、接着发下一条，等于把正在生效的那一步打断；而且最后还有一刀「A2DP 断开重连」，CarLife 期间这一刀会把手机投屏的声音一起掐掉。现在：① 判定改成「等焦点」——每 150ms 读一次，最多等 2.2 秒，等到了就地收手，不再提前下结论；② 阶梯按你实测有效的顺序重排：launchByFocus(5) → 蓝牙服务 IMusicManager play → 原车 pause(3)+play(5) → 原车 extend(→5) → Cmd play(5) →（兜底）A2DP 重连 → BtMusic.play，每条成功后补一条 play；③ CarLife 在跑时跳过 A2DP 断开重连；④ 自动切（进 CarLife、开机恢复）一律 force：焦点就算读成 5 也把整组跑一遍，专治「图标蓝牙、声音还是 U 盘」；⑤ 进 CarLife 的判断不再看界面上的蓝牙模式标志，直接看焦点号。诊断总表第 ① 段那两行「CarLife 切源记录」「最近一次切源结果」会写清这次是哪条触发的、卡在哪一档。",
-    "name": "5.10.83",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.83-universal.apk",
-    "sha256": "927bc3f65338e7d2fbcfa20ceae3183f40bf2ac37ae586a734902e8c65824755",
-    "size": 3216241,
-    "apkName": "C5XLauncher-v5.10.83-universal.apk",
-    "vc": 310,
-    "urls": [
-      "https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.83-universal.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.83-universal.apk",
-      "https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.83-universal.apk"
-    ]
-  }
-}
+{"launcher":{"note":"这一版按你两句话改：断开 CarLife 自动切回 U 盘、开机默认就是 U 盘在放。① CarLife 一断（DISCONNECTED 广播）就看焦点：只要还在蓝牙(5)或者还挂着蓝牙模式，立刻切回 U 盘，并把这个动作写进诊断第 ① 段的 CarLife 切源记录（「CarLife 断开 → 切回 U 盘」）。这一路 force：手机那头刚断投屏，焦点可能还读成 5 但声音其实已经断了，不 force 会被短路成「不用切」。② 开机默认 U 盘出声：以前开机那一枪只看焦点、不看有没有真在出声，原车常见的「焦点在 U 盘、播放器停着」会被判成「已在 U 盘」直接跳过，于是静音；现在焦点就算已是 3 也补一条 play 出去，并且忽略上次遗留的蓝牙模式标记（上次是在 CarLife 里切的蓝牙，那个标记会留到下次开机，以前它等于「开机不恢复 U 盘」）。③ 补了两拍：1.8 秒之后再加 5 秒、9 秒各查一次，只在「不在 U 盘 且 没有 CarLife 在投屏 且 不是原车播放器模式」时才动手，车机冷启动媒体服务起得慢也能兜住。④ 开机这一路不断手机 A2DP（免得多一次重连），只有 CarLife 断开那一路才允许动蓝牙路由。另外，上一版两条（切完蓝牙音源不把 CarLife 顶掉、歌词对不上就删缓存重下）都还在。全部未实车验证。","name":"5.10.85","url":"https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.85-universal.apk","sha256":"59f1a1b0dffb62d801d61c63cf3521a610a5ad45b3b8f079ada0fbcd69ed50a4","size":3220337,"apkName":"C5XLauncher-v5.10.85-universal.apk","vc":312,"urls":["https://gh-proxy.com/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.85-universal.apk","https://ghproxy.net/https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.85-universal.apk","https://raw.githubusercontent.com/zhaomingming1309/my_c5x_update/main/C5XLauncher-v5.10.85-universal.apk"]}}
